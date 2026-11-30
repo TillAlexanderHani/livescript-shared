@@ -21090,8 +21090,22 @@
       "feed": "The Indicator (Planet Money)",
       "processed": "2026-11-30T09:21:33.838377+00:00",
       "episode_id": "e462f0a8db2eca05"
+    },
+    "e9746973b335cc3f": {
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/539df93b-7ee9-4dde-846a-44965a23b992.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "From Market Caution to Conviction",
+      "feed": "Thoughts on the Market",
+      "processed": "2026-11-30T22:59:42.588847+00:00",
+      "episode_id": "e9746973b335cc3f"
+    },
+    "053e21c8094e70d5": {
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/e67f1eef-1644-4eeb-b77a-484ea01aeb59/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=e67f1eef-1644-4eeb-b77a-484ea01aeb59&feed=tc4zxWgX",
+      "title": "NVIDIA Hearing Risk, AI Regulation and Holiday Shopping Trends",
+      "feed": "CNBC - The Exchange",
+      "processed": "2026-11-30T23:06:04.878583+00:00",
+      "episode_id": "053e21c8094e70d5"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-11-30T09:21:33.838415+00:00"
+  "last_updated": "2026-11-30T23:06:04.878624+00:00"
 }
