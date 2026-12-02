@@ -21153,8 +21153,36 @@
       "feed": "Bloomberg FICC Focus",
       "processed": "2026-12-02T07:38:50.362546+00:00",
       "episode_id": "6e55e13582e20e85"
+    },
+    "2711cc0ac3952df6": {
+      "url": "https://www.buzzsprout.com/2374938/episodes/20206654-bolivia-the-political-cost-of-economic-reform.mp3",
+      "title": "Bolivia: The Political Cost of Economic Reform",
+      "feed": "Horizontes de Latinoamérica (S&P Global)",
+      "processed": "2026-12-02T12:05:53.992987+00:00",
+      "episode_id": "2711cc0ac3952df6"
+    },
+    "2e06ee32b17ac23f": {
+      "url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
+      "title": "Remembering Warren Buffett’s big bet",
+      "feed": "Planet Money",
+      "processed": "2026-12-02T12:07:53.564301+00:00",
+      "episode_id": "2e06ee32b17ac23f"
+    },
+    "8dc9c0b89dd963f3": {
+      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/557f3d34-b3a3-4a35-8958-b36123162143/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=557f3d34-b3a3-4a35-8958-b36123162143&feed=IFy3imsg&t=podcast&e=nx-s1-6060852&p=510325&d=541&size=8666888",
+      "title": "The spite acquisition that launched Warren Buffett (encore)",
+      "feed": "The Indicator (Planet Money)",
+      "processed": "2026-12-02T12:13:43.073530+00:00",
+      "episode_id": "8dc9c0b89dd963f3"
+    },
+    "26627b0b3dd6c1c4": {
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b0f1cc8a251010def54f31a/media.mp3",
+      "title": "Will Kevin Warsh ruin Christmas?",
+      "feed": "Financial Times Unhedged",
+      "processed": "2026-12-02T12:15:19.748733+00:00",
+      "episode_id": "26627b0b3dd6c1c4"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-02T07:38:50.362603+00:00"
+  "last_updated": "2026-12-02T12:15:19.748776+00:00"
 }
