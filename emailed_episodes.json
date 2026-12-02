@@ -21181,8 +21181,15 @@
       "feed": "Financial Times Unhedged",
       "processed": "2026-12-02T12:15:19.748733+00:00",
       "episode_id": "26627b0b3dd6c1c4"
+    },
+    "1de4e8b6e6fa16e3": {
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD6332108386.mp3",
+      "title": "How AI Is Reshaping the Workplace at Goldman Sachs",
+      "feed": "Goldman Sachs Exchanges",
+      "processed": "2026-12-02T14:51:03.810915+00:00",
+      "episode_id": "1de4e8b6e6fa16e3"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-02T12:15:19.748776+00:00"
+  "last_updated": "2026-12-02T14:51:03.810965+00:00"
 }
