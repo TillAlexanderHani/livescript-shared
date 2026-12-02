@@ -1,4 +1,70 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "Can Robots Make America Build Again?",
+      "published": "Tue, 01 Dec 2026 23:00:00 -0000",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/2ba39a4e-bc12-434e-a462-b6fb7f6290c8.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "feed": "Thoughts on the Market",
+      "provider": "Morgan Stanley",
+      "priority": 2,
+      "tags": [
+        "Robotics",
+        "AI",
+        "Manufacturing",
+        "Onshoring",
+        "Supply chain",
+        "China",
+        "USD",
+        "Trade"
+      ],
+      "summary": "**Summary**\nMorgan Stanley's physical AI and robotics strategist Adam Jonas argues that robotics and \"physical AI\" represent the next leg of the AI trade, shifting focus from converting energy to intelligence via digital agents (AI 1.0) to doing so via physical agents like robots (AI 2.0). The thesis centers on 2027 as an inflection year for deployments, with implications for US manufacturing competitiveness versus China.\n\n**Key points**\n- Morgan Stanley frames physical AI/robotics as economically multiplicative (potential to multiply global GDP of $120 trillion), militarily deterministic, and socially disruptive.\n- Humanoid robots remain far from cost/productivity parity with human labor for scaled tasks.\n- Autonomous vehicles and sidewalk robots are expected to see a 5-10x increase in US and China deployments in 2027.\n- Autonomous weapons systems (drones, space-based robots) are drawing more attention amid current geopolitical tensions.\n- \"Agentic manufacturing\" (robot arms/conveyances) is seen as key to US reshoring of chip manufacturing (logic and memory) and rebuilding supply chain resilience against geopolitical rivals.\n- Morgan Stanley believes China may hold an edge in AI 2.0 (physical/robotics) due to proximity to manufacturing supply chains and data collection, even if the US led in AI 1.0 (compute, foundation models).\n- Physical AI is framed as a potential job creator for low/middle income households, addressing AI's current political/PR problem in the US.\n\n**FX / rates implications**\n- No direct FX or rates read-through; this is a long-horizon equity/thematic strategy piece, not a macro data or policy event.\n- Indirect channel: if agentic manufacturing accelerates US chip/semiconductor onshoring, this reinforces the broader US-China tech/supply-chain decoupling theme relevant to CNY/CNH positioning and Asia tech-exporter currencies (KRW, TWD) over the medium term.\n\n**Watch list**\n- 2027 flagged repeatedly as the year for major robotics/autonomous-vehicle deployment milestones and onshoring progress — a theme to revisit rather than an immediate catalyst.",
+      "summarized_at": "2026-12-02T07:19:52.570677+00:00"
+    },
+    {
+      "title": "The spectacular rise and fall of Enron",
+      "published": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://sphinx.acast.com/p/acast/s/behindthemoney/e/6b0dd41dad7c08b037e92c1a/media.mp3",
+      "feed": "Financial Times Behind the Money (Macro)",
+      "provider": "Financial Times",
+      "priority": 3,
+      "tags": [
+        "Credit",
+        "Risk sentiment",
+        "S&P 500",
+        "Private credit",
+        "Short selling",
+        "Corporate governance",
+        "AI bubble"
+      ],
+      "summary": "**Summary**\nFT's Behind the Money marks 25 years since Enron's collapse with journalist Bethany McLean (Fortune, The Smartest Guys in the Room), tracing how a natural-gas pipeline company became a $70bn trading giant built on mark-to-market accounting and off-balance-sheet special purpose entities before imploding into bankruptcy in December 2001. For a macro trader the relevance is thematic rather than EM-specific: it's a case study in opacity, cult-of-personality investing, and the erosion of market discipline that recurs in every credit cycle.\n\n**Key points**\n- Enron used mark-to-market (\"mark to myth\") accounting on illiquid gas/power/broadband contracts with no observable price, booking future profits upfront while cash flow lagged.\n- CFO Andy Fastow ran off-balance-sheet partnerships that transacted almost exclusively with Enron itself, later deemed illegal due to a secret side agreement with CEO Jeff Skilling.\n- Stock fell from $90 to pennies within months in 2001; a rescue bid from rival Dynegy collapsed after due diligence.\n- McLean notes the parallel to today's private credit market: short seller Jim Chanos calls current conditions a \"golden age of fraud,\" warning that unobservable marks in private credit are rarely marked conservatively.\n- Shrinking short-seller community (many burned shorting the AI trade) means fewer skeptical voices checking bubble dynamics; McLean flags a recent ~$1m sale of Nvidia CEO's leather jacket as a cult-of-personality red flag, explicitly declining to equate Nvidia with Enron.\n\n**FX / rates implications**\n- No direct EM FX/rates read-through; relevance is via general risk-sentiment/credit-cycle framing — a reminder to watch private credit valuation risk and AI-equity froth as potential catalysts for a broader risk-off move that would hit EM carry trades.\n\n**Watch list**\n- Private credit mark-to-model valuations and any signs of AI-bubble unwind affecting broader risk sentiment and credit spreads.",
+      "summarized_at": "2026-12-02T07:31:14.214822+00:00"
+    },
+    {
+      "title": "Macro Matters: BI’s Worthington on Europe, UK, 2027 Rates View",
+      "published": "Tue, 01 Dec 2026 14:36:00 -0000",
+      "url": "https://traffic.megaphone.fm/BLM8111500334.mp3",
+      "feed": "Bloomberg FICC Focus",
+      "provider": "Bloomberg Intelligence",
+      "priority": 4,
+      "tags": [
+        "EUR",
+        "France",
+        "Italy",
+        "ECB",
+        "GBP",
+        "BoE",
+        "Gilts",
+        "Fed",
+        "USD",
+        "Brent",
+        "Inflation",
+        "Elections",
+        "Credit spreads",
+        "UST 10y"
+      ],
+      "summary": "**Summary**\nBloomberg Intelligence strategists Hugh Worthington and Ira Jersey lay out 2027 rate outlooks for Europe, the UK and the US, with French political risk and spread widening as the dominant theme, alongside ECB, BoE and Fed hike paths. While no EM Asia/LATAM names are mentioned, the discussion is a direct read on global risk appetite, core rates and USD drivers that set the backdrop for EM carry trades.\n\n**Key points**\n- French 10y OAT-Bund spreads blew out from a 65-90bp range to near 150bp after far-left candidate Jean-Luc Melenchon floated repudiating ECB-bought debt; spreads could test 175-200bp into Q1 2027 presidential elections (first round April/May).\n- France must issue €330-340bn gross debt in 2027, with ~€200bn needing new buyers after QT and net issuance effects.\n- Italy now trades ~40bp through France, a reversal of historical relative value.\n- ECB expected to hike on Dec 17 (fully priced) with one more hike possible by June (conviction low); Eurozone inflation seen peaking near 4% in Q1 2027 before falling sharply, undershooting the 2% target by end-2027.\n- BoE hiked last meeting, another hike ~80% priced for Dec 17; UK mortgage refinancing shock (5-yr fixes rolling from ~1-1.3% to 5%+) seen as a major consumer/political risk, with snap-election speculation around new PM Andy Burnham.\n- Fed meets Dec 9 with a hike fully priced, plus a possible March hike; repo rates near 4% signal reserve scarcity, likely prompting Fed bill purchases/reserve management operations rather than a dovish pivot.\n\n**FX / rates implications**\n- EUR: ECB seen near terminal (2.75%) after a December hike, with persistent high inflation prints supporting front-end yields even without further hikes materializing — modest EUR support near-term, but French political risk caps upside and is a tail risk for broader European risk sentiment.\n- GBP: Gilts offer a hawkish BoE with yields now above US Treasuries; mortgage-driven consumer pain and snap-election risk are a stagflationary/negative GBP tail risk into H1 2027.\n- USD/Risk: Fed hiking into Dec 9 and possibly March, with the \"Fed put\" set far lower (~25% equity drawdown) than markets assume — a hawkish Fed and firmer front-end UST yields are USD-supportive and a headwind for EM carry.\n- Oil: Brent near/under $90 eases ECB inflation pressure modestly, a mild commodity-driven disinflationary signal relevant to broader EM terms-of-trade.\n\n**Watch list**\n- ECB and BoE meetings both on Dec 17; Fed meeting Dec 9.\n- French presidential election first round (April) and runoff (May 2027); possible UK snap election risk clustering around the same window.\n- Eurozone Q1 2027 inflation prints (~4% peak) and UK mortgage refinancing wave over the next six months.\n- US repo rates approaching 4% and potential Fed reserve-management Treasury bill purchases.",
+      "summarized_at": "2026-12-02T07:38:50.362546+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-02"
 }

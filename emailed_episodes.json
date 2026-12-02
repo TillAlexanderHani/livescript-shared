@@ -21125,8 +21125,36 @@
       "feed": "The China-Global South Podcast",
       "processed": "2026-12-01T16:58:31.511495+00:00",
       "episode_id": "c20e8de1b22ff863"
+    },
+    "0f488a110a39e133": {
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/2ba39a4e-bc12-434e-a462-b6fb7f6290c8.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "Can Robots Make America Build Again?",
+      "feed": "Thoughts on the Market",
+      "processed": "2026-12-02T07:19:52.570677+00:00",
+      "episode_id": "0f488a110a39e133"
+    },
+    "d3743d1021f20117": {
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/ac960021-991f-4dd0-a251-211de6a77d0b/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=ac960021-991f-4dd0-a251-211de6a77d0b&feed=tc4zxWgX",
+      "title": "NVIDIA Goes to Washington, AI Cyber Risks and Fed Hike Debate",
+      "feed": "CNBC - The Exchange",
+      "processed": "2026-12-02T07:23:50.181802+00:00",
+      "episode_id": "d3743d1021f20117"
+    },
+    "6401736de3998ec9": {
+      "url": "https://sphinx.acast.com/p/acast/s/behindthemoney/e/6b0dd41dad7c08b037e92c1a/media.mp3",
+      "title": "The spectacular rise and fall of Enron",
+      "feed": "Financial Times Behind the Money (Macro)",
+      "processed": "2026-12-02T07:31:14.214822+00:00",
+      "episode_id": "6401736de3998ec9"
+    },
+    "6e55e13582e20e85": {
+      "url": "https://traffic.megaphone.fm/BLM8111500334.mp3",
+      "title": "Macro Matters: BI’s Worthington on Europe, UK, 2027 Rates View",
+      "feed": "Bloomberg FICC Focus",
+      "processed": "2026-12-02T07:38:50.362546+00:00",
+      "episode_id": "6e55e13582e20e85"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-01T16:58:31.511536+00:00"
+  "last_updated": "2026-12-02T07:38:50.362603+00:00"
 }
