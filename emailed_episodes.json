@@ -21237,8 +21237,29 @@
       "feed": "The Indicator (Planet Money)",
       "processed": "2026-12-03T12:36:52.689661+00:00",
       "episode_id": "a07a94f7058a616b"
+    },
+    "9d0abd743c1e2932": {
+      "url": "https://traffic.megaphone.fm/BLM8656062880.mp3",
+      "title": "FX Moment: Dollar Bulls Rule Now But 2027 Fortunes Could Turn",
+      "feed": "Bloomberg FICC Focus",
+      "processed": "2026-12-03T16:25:40.439604+00:00",
+      "episode_id": "9d0abd743c1e2932"
+    },
+    "59b02b6243d1585f": {
+      "url": "https://traffic.libsyn.com/secure/ea0f0fdd-2944-4ff3-8a00-704e8c67d58b/CGSP_-_Leland_Lazarus_1.mp3?dest-id=4287628",
+      "title": "The U.S. Wants to Reduce China's Influence in Latin America. Here's the Challenge",
+      "feed": "The China-Global South Podcast",
+      "processed": "2026-12-03T16:30:22.844281+00:00",
+      "episode_id": "59b02b6243d1585f"
+    },
+    "bf43d2fe1dc4a44b": {
+      "url": "https://pdst.fm/e/traffic.megaphone.fm/THRH6634204785.mp3",
+      "title": "The US economy – now what?",
+      "feed": "Reuters Econ World",
+      "processed": "2026-12-03T16:33:44.169647+00:00",
+      "episode_id": "bf43d2fe1dc4a44b"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-03T12:36:52.689706+00:00"
+  "last_updated": "2026-12-03T16:33:44.169682+00:00"
 }
