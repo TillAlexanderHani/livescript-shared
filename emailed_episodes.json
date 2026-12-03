@@ -21258,8 +21258,29 @@
       "feed": "Reuters Econ World",
       "processed": "2026-12-03T16:33:44.169647+00:00",
       "episode_id": "bf43d2fe1dc4a44b"
+    },
+    "b429756ebed7a09f": {
+      "url": "https://www.buzzsprout.com/1572577/episodes/20219434-fed-hikes-mid-cycle-adjustment-or-sustained-tightening-cycle.mp3",
+      "title": "Fed hikes: mid-cycle adjustment or sustained tightening cycle?",
+      "feed": "Standard Chartered Macro Bytes",
+      "processed": "2026-12-03T19:24:38.761660+00:00",
+      "episode_id": "b429756ebed7a09f"
+    },
+    "ca01e22be691c65c": {
+      "url": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/hrkymfq2jyzqbvzh/Macrovoices-2026-12-03-Charlie-McElligott.mp3",
+      "title": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+      "feed": "Macro Voices",
+      "processed": "2026-12-03T19:35:02.256097+00:00",
+      "episode_id": "ca01e22be691c65c"
+    },
+    "06d5ec68b79c6d56": {
+      "url": "https://traffic.megaphone.fm/BLM3362508352.mp3",
+      "title": "Macro Matters: Constitution’s Kinton on SOFR, Fed and Options",
+      "feed": "Bloomberg FICC Focus",
+      "processed": "2026-12-03T19:38:52.292245+00:00",
+      "episode_id": "06d5ec68b79c6d56"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-03T16:33:44.169682+00:00"
+  "last_updated": "2026-12-03T19:38:52.292290+00:00"
 }
