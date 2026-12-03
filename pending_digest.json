@@ -1,4 +1,64 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "U.S.-China Tech Tensions Move Into New Territory",
+      "published": "Wed, 02 Dec 2026 22:30:00 -0000",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/34446995-6916-4ba4-8c6e-ec53f3f21c06.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "feed": "Thoughts on the Market",
+      "provider": "Morgan Stanley",
+      "priority": 4,
+      "tags": [
+        "China",
+        "USD",
+        "CNY",
+        "Trade",
+        "Tariffs",
+        "Semiconductors",
+        "AI chips",
+        "Rare earths",
+        "Risk sentiment"
+      ],
+      "summary": "**Summary**\nMorgan Stanley's public policy team sees U.S.-China tech de-risking escalating further, with new Commerce Department rules now restricting not just where advanced AI chips are sold but who can use them once installed overseas, including cloud rental access. This matters for an EM trader because China risk/trade tension cycles are a recurring driver of CNY sentiment, regional tech-supply-chain currencies, and broader risk appetite.\n\n**Key points**\n- New rule extends licensing requirements to chips already installed overseas; cloud providers may now need a U.S. license to rent large compute blocks to Chinese firms.\n- Both Washington and Beijing are pursuing \"AI sovereignty\"; U.S. could expand licensing to more countries or restrict U.S.-based data center access for Chinese companies.\n- Legislative vehicles to watch: year-end NDAA, the Remote Access Security Act (would codify Commerce's authority, possibly reducing White House negotiating flexibility), and the MATCH Act (aims to align allies' export controls, though cooperation-dependent).\n- Trump has floated taxing firms building data centers overseas; MS sees low near-term odds, and even if passed it may not repatriate projects given power-capacity scarcity.\n- China holds counter-leverage via critical minerals/rare earths — the \"chips for rare earths equilibrium\" is the key guardrail against broader escalation.\n- Busan trade truce expires January 11; a durable breakdown could push restrictions beyond chips/data centers toward Chinese AI models (seen as lower-probability near term).\n- Sector read: tighter licensing delays chip deployment despite strong demand (semis); Chinese cloud operators face more overseas hurdles, potentially ceding Southeast Asia capacity to U.S. hyperscalers over time; power-constrained data centers already operating become more valuable.\n\n**FX / rates implications**\n- CNY/CNH: headline risk from escalating chip/data-center restrictions is a persistent overhang; watch for retaliation via rare-earth export controls, which previously pressured sentiment broadly across EM Asia.\n- Broader risk sentiment: tech de-risking escalation is a risk-off catalyst that can widen EM credit spreads and pressure high-beta Asia FX (KRW, TWD) given semiconductor supply-chain exposure, even though not explicitly named here.\n- USD: incremental export-control tightening reinforces a bifurcated global tech/capex landscape, generally USD-supportive on safe-haven/onshoring flows.\n\n**Watch list**\n- January 11, 2026: Busan trade truce expiration — key date for escalation/de-escalation risk.\n- Year-end NDAA negotiations and whether Remote Access Security Act or MATCH Act provisions are attached.\n- Any Chinese retaliatory move on rare earths/critical minerals.\n- Commerce Department follow-on rules expanding licensing to additional countries or U.S.-based data center access.",
+      "summarized_at": "2026-12-03T12:04:30.457114+00:00"
+    },
+    {
+      "title": "Remembering Warren Buffett",
+      "published": "Wed, 2 Dec 2026 19:33:44 +0000",
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/48293a20-c0ba-46a7-8ccb-2570a06a25d4/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=48293a20-c0ba-46a7-8ccb-2570a06a25d4&feed=tc4zxWgX",
+      "feed": "CNBC - The Exchange",
+      "provider": "CNBC",
+      "priority": 2,
+      "tags": [
+        "Berkshire Hathaway",
+        "S&P 500",
+        "Nasdaq",
+        "Dow",
+        "VIX",
+        "Risk sentiment",
+        "Nvidia",
+        "Credit"
+      ],
+      "summary": "**Summary**\nThis is a tribute episode on CNBC's The Exchange marking the death of Warren Buffett at age 96, featuring reflections from Becky Quick, Berkshire legal advisor Ron Olson, and Oaktree's Howard Marks on his investing philosophy and legacy. Market relevance is incidental — the segment layers in same-day equity index moves, a Nvidia/China export-controls hearing on Capitol Hill, and a VIX-driven tactical trading discussion.\n\n**Key points**\n- Buffett transformed Berkshire Hathaway from a failing textile mill into a $1.2 trillion conglomerate; successor Greg Abel now runs operations and capital allocation.\n- Buffett's 1991 crisis management of Solomon Brothers and his 2008 $5 billion crisis-era investment in Goldman Sachs are recounted as examples of counter-cyclical, trust-based decision-making.\n- Howard Marks notes Buffett avoided market timing, sat out the dot-com bubble, and deployed capital aggressively only when others wouldn't (Solomon, Goldman).\n- Same-day tape: Dow +421pts (+0.8%), S&P +10, Nasdaq roughly flat/down, Nvidia -2.5% amid a second day of Capitol Hill testimony over alleged chip diversion to China and an alleged Chinese spy contact; CEO Jensen Huang faces a Senate Banking Committee hearing next.\n- Jeff Kilberg (KKM Financial) discusses using the VIX (recently collapsed from 40 to 18) as a tactical signal, expecting a \"Santa Claus rally,\" and rotating into AI/semis (Nvidia, Broadcom, TSM, Dell) from healthcare.\n\n**FX / rates implications**\n- No direct EM Asia/LATAM, Fed, USD, or UST content; relevance to the book is limited to general US risk-sentiment context (equity index levels, VIX compression) that typically correlates with broader global risk-on conditions supportive of EM carry trades.\n- The Nvidia/China export-control controversy is a tangential reminder of ongoing US-China tech/trade friction, a background risk factor for CNY/CNH and broader Asia EM sentiment, though not elaborated on with policy specifics here.\n\n**Watch list**\n- Nvidia CEO Jensen Huang's public testimony before the Senate Banking Committee (next day after this taping).\n- VIX trajectory (currently near 18) as a risk-sentiment gauge Kilberg is using to time tactical AI/semis allocation into a potential year-end rally.",
+      "summarized_at": "2026-12-03T12:10:22.890642+00:00"
+    },
+    {
+      "title": "Canada wants the old America back",
+      "published": "Thu, 03 Dec 2026 08:00:01 +0000",
+      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/557f3d34-b3a3-4a35-8958-b36123162143/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=557f3d34-b3a3-4a35-8958-b36123162143&feed=IFy3imsg&t=podcast&e=nx-s1-6058254&p=510325&d=590&size=9453048",
+      "feed": "The Indicator (Planet Money)",
+      "provider": "NPR",
+      "priority": 2,
+      "tags": [
+        "Berkshire Hathaway",
+        "Equities",
+        "Value investing",
+        "Insurance",
+        "Geico",
+        "Carry"
+      ],
+      "summary": "**Summary**\nThis is a biographical retrospective on Warren Buffett, who died at 96, tracing his path from an obsessive bottle-cap-collecting child in Depression-era Omaha to the \"Oracle of Omaha.\" It covers his early \"cigar butt\" value-investing approach and the 1960s acquisition of Berkshire Hathaway, but contains no current market data or policy content relevant to EM FX/rates trading.\n\n**Key points**\n- Buffett died at 96; led Berkshire Hathaway for six decades and amassed roughly $150 billion in wealth.\n- As a 20-year-old, he visited GEICO's offices directly to learn the insurance business, later buying the company decades later; he recognized that insurers get \"free money\" via premiums collected before claims are paid (the float concept).\n- He trained under Benjamin Graham, father of value investing, hunting \"cigar butt\" companies — cheap, ignored firms sitting on cash/assets worth more than their stock price.\n- In the mid-1960s he acquired Berkshire Hathaway, then a failing textile mill, originally intending a short-term trade but ousting CEO Seabury Stanton out of personal dislike; Buffett later called the purchase itself \"a terrible mistake,\" though it became the vehicle for his broader acquisition empire.\n- By the late 1960s he was worth about $10 million but remained largely unknown outside a small circle, deliberately avoiding publicity to keep finding mispriced opportunities.\n\n**FX / rates implications**\nNone directly — this is a historical/biographical piece with no discussion of currencies, central banks, rates, or current market positioning.\n\n**Watch list**\n- Potential market attention to Berkshire Hathaway shares and succession/portfolio-management commentary in the wake of Buffett's death, though not addressed in this transcript.",
+      "summarized_at": "2026-12-03T12:36:52.689661+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-03"
 }
