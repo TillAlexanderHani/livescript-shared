@@ -21279,8 +21279,29 @@
       "feed": "Bloomberg FICC Focus",
       "processed": "2026-12-03T19:38:52.292245+00:00",
       "episode_id": "06d5ec68b79c6d56"
+    },
+    "59174ff621836c56": {
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/35802800-57c5-4bb6-af40-b047f2f885d3/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=35802800-57c5-4bb6-af40-b047f2f885d3&feed=tc4zxWgX",
+      "title": "NVIDIA Hearing, NSA Crypto Warning and AI Jobs Boom",
+      "feed": "CNBC - The Exchange",
+      "processed": "2026-12-03T21:17:49.448695+00:00",
+      "episode_id": "59174ff621836c56"
+    },
+    "2179cd865ce6f9d7": {
+      "url": "https://traffic.megaphone.fm/CLS4793797903.mp3",
+      "title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+      "feed": "Invest Like the Best",
+      "processed": "2026-12-03T21:25:35.669407+00:00",
+      "episode_id": "2179cd865ce6f9d7"
+    },
+    "b4e61c2815760796": {
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b11d1588a789222c7c8e5d7/media.mp3",
+      "title": "Warren Buffett: Great guy or PR genius?",
+      "feed": "Financial Times Unhedged",
+      "processed": "2026-12-03T21:32:13.374292+00:00",
+      "episode_id": "b4e61c2815760796"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-03T19:38:52.292290+00:00"
+  "last_updated": "2026-12-03T21:32:13.374356+00:00"
 }
