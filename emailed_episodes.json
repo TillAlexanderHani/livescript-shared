@@ -21335,8 +21335,64 @@
       "feed": "Standard Chartered India - Money Insights",
       "processed": "2026-12-04T11:17:14.164200+00:00",
       "episode_id": "6dfb0bc42bc5345d"
+    },
+    "b8eacc092d28122b": {
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD1181283126.mp3",
+      "title": "Why AI Capex Will Impact Markets Beyond Tech in 2027",
+      "feed": "Goldman Sachs The Markets",
+      "processed": "2026-12-04T18:23:44.324241+00:00",
+      "episode_id": "b8eacc092d28122b"
+    },
+    "e1145568933c2eba": {
+      "url": "https://mcdn.podbean.com/mf/web/mkidcic9z6nyp7ah/AARFX261204_KAL-1-EEIJL9PI.mp3",
+      "title": "Global FX: USD post-payrolls, CB previews, USD/JPY intervention watch, seasonality & vol",
+      "feed": "At Any Rate Podcast",
+      "processed": "2026-12-04T18:26:41.871655+00:00",
+      "episode_id": "e1145568933c2eba"
+    },
+    "aa53b8eaffd59631": {
+      "url": "https://traffic.libsyn.com/secure/treasurycast/ElevenLabs_0717_INNO26_Swinkels.mp3?dest-id=1534493",
+      "title": "Brewing Growth from Within",
+      "feed": "TMI TreasuryCast (HSBC Treasury Beyond Borders inside)",
+      "processed": "2026-12-04T18:28:38.662012+00:00",
+      "episode_id": "aa53b8eaffd59631"
+    },
+    "78eeef6d8689bb75": {
+      "url": "https://sphinx.acast.com/p/open/s/6476e27317ed970011e62580/e/6b1291462c97448789bb4f91/media.mp3",
+      "title": "What’s next after the AI correction? -- The Macro Brief",
+      "feed": "The Macro Brief (HSBC Global Research)",
+      "processed": "2026-12-04T18:32:21.258848+00:00",
+      "episode_id": "78eeef6d8689bb75"
+    },
+    "90ac16c67e46ebf6": {
+      "url": "https://traffic.libsyn.com/secure/macrohive/MH_w_WAY_.mp3?dest-id=1929056",
+      "title": "Ep. 387: Niobe Way on Masculinity, the Crisis of Connection, and Nurturing Social Health",
+      "feed": "Macro Hive Conversations",
+      "processed": "2026-12-04T18:50:48.839567+00:00",
+      "episode_id": "90ac16c67e46ebf6"
+    },
+    "6037c3f84b0cf896": {
+      "url": "https://www.buzzsprout.com/1662247/episodes/20223547-through-the-noise-lessons-from-the-oracle.mp3",
+      "title": "Through the noise: Lessons from the Oracle",
+      "feed": "Standard Chartered Money Insights",
+      "processed": "2026-12-04T18:58:29.559816+00:00",
+      "episode_id": "6037c3f84b0cf896"
+    },
+    "5bbe7d327052ac4b": {
+      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/f5eb4857-4c25-4dc6-8e06-036b7f25bde1/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=f5eb4857-4c25-4dc6-8e06-036b7f25bde1&feed=IFy3imsg&t=podcast&e=nx-s1-6064856&p=510325&d=537&size=8601687",
+      "title": "Is America’s creative class shrinking?",
+      "feed": "The Indicator (Planet Money)",
+      "processed": "2026-12-04T18:59:43.415769+00:00",
+      "episode_id": "5bbe7d327052ac4b"
+    },
+    "e1e91962cabe1ed5": {
+      "url": "https://traffic.libsyn.com/secure/ea0f0fdd-2944-4ff3-8a00-704e8c67d58b/CGSP_-_Derek_Scissors.mp3?dest-id=4287628",
+      "title": "For 25 Years, China Helped Build Africa. Now Things Are Changing.",
+      "feed": "The China-Global South Podcast",
+      "processed": "2026-12-04T19:09:17.721150+00:00",
+      "episode_id": "e1e91962cabe1ed5"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-04T11:17:14.164244+00:00"
+  "last_updated": "2026-12-04T19:09:17.721197+00:00"
 }
