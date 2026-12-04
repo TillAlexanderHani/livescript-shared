@@ -21307,8 +21307,36 @@
       "feed": "Thoughts on the Market",
       "processed": "2026-12-04T01:32:31.701357+00:00",
       "episode_id": "fdf2c045b817cbc2"
+    },
+    "be653c963b1ac795": {
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD8795851790.mp3",
+      "title": "The Importance of Staying Invested Through Market Cycles",
+      "feed": "Goldman Sachs Exchanges",
+      "processed": "2026-12-04T10:58:31.027730+00:00",
+      "episode_id": "be653c963b1ac795"
+    },
+    "8ac8f70b0015f640": {
+      "url": "https://rss.art19.com/episodes/6cd3b947-8d1e-4b8d-aff0-18ffb227efa2.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "280: 2027 Investment Outlook: How AI, Bonds and Market Risks Are Changing Portfolios",
+      "feed": "BlackRock - The Bid",
+      "processed": "2026-12-04T11:01:17.278312+00:00",
+      "episode_id": "8ac8f70b0015f640"
+    },
+    "fc118bf4a90614d2": {
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/fab5200e-5b47-4f34-913a-b51500f073b7/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "title": "Bing Gordon on the Gamification of Everything",
+      "feed": "Odd Lots (Bloomberg)",
+      "processed": "2026-12-04T11:14:16.924650+00:00",
+      "episode_id": "fc118bf4a90614d2"
+    },
+    "6dfb0bc42bc5345d": {
+      "url": "https://www.buzzsprout.com/1885786/episodes/20223008-indian-markets-take-a-breather-ahead-of-rbi-policy.mp3",
+      "title": "Indian Markets Take a Breather Ahead of RBI Policy",
+      "feed": "Standard Chartered India - Money Insights",
+      "processed": "2026-12-04T11:17:14.164200+00:00",
+      "episode_id": "6dfb0bc42bc5345d"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-04T01:32:31.701392+00:00"
+  "last_updated": "2026-12-04T11:17:14.164244+00:00"
 }

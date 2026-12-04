@@ -1,4 +1,67 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "The Importance of Staying Invested Through Market Cycles",
+      "published": "Fri, 04 Dec 2026 05:00:00 -0000",
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD8795851790.mp3",
+      "feed": "Goldman Sachs Exchanges",
+      "provider": "Goldman Sachs",
+      "priority": 3,
+      "tags": [
+        "S&P 500",
+        "Equities",
+        "Inflation",
+        "Geopolitics",
+        "Risk sentiment",
+        "Commodities",
+        "Oil",
+        "Crypto",
+        "Credit",
+        "US economy"
+      ],
+      "summary": "**Summary**\nGoldman Sachs Asset & Wealth Management's outgoing CIO Sharmeen Mussavar-Rahmani reflects on 33 years of market cycles, reiterating her long-held house views: stay invested in US equities, US preeminence, and US economic resilience. While framed as a career retrospective, she offers concrete color on recent S&P 500 volatility, the US economy's resilience to geopolitical shocks, and her skepticism toward commodities and crypto as strategic asset classes.\n\n**Key points**\n- S&P 500 market cap swung from ~$67tn peak in October to just under $60tn at the recent trough, a move she attributes to irrational, extreme fear/greed dynamics rather than fundamentals, given 2026 earnings growth near 30% and robust 2027 outlook.\n- She separates geopolitical \"noise from signal\": the Russia-Ukraine war (400-450k Russian fatalities cited) and the Iran-US conflict (oil spike then retreat) have had limited lasting impact on US growth/earnings; tariffs also had smaller-than-feared economic effects.\n- Commodities are explicitly excluded from strategic allocation — spot returns lag inflation and generate no income, though tactical trades (e.g., a long-running Uranium position on nuclear-energy demand) can persist for years. Crypto is dismissed as pure speculation, not an investable asset class.\n- Post-GFC, the team held a multi-year tactical overweight in high yield credit.\n\n**FX / rates implications**\n- No direct EM FX/rates signal, but reinforces a broader \"US exceptionalism\" narrative (resilient growth, strong earnings, dollar-supportive) that macro desks should weigh against EM carry trades.\n- Explicit caution on emerging markets as an asset class (\"be very cautious... have very limited exposure\") reflects a structurally underweight EM stance among large US wealth allocators — a mild headwind for EM flow narratives.\n- Geopolitical risk (Russia-Ukraine, Middle East) framed as having muted macro spillover so far, consistent with contained oil price pass-through.\n\n**Watch list**\n- US Q4/full-year 2026 earnings season as a test of the \"US resilience\" thesis.\n- Any renewed oil price volatility from Iran-related tensions.",
+      "summarized_at": "2026-12-04T10:58:31.027730+00:00"
+    },
+    {
+      "title": "280: 2027 Investment Outlook: How AI, Bonds and Market Risks Are Changing Portfolios",
+      "published": "Fri, 04 Dec 2026 05:00:00 -0000",
+      "url": "https://rss.art19.com/episodes/6cd3b947-8d1e-4b8d-aff0-18ffb227efa2.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "feed": "BlackRock - The Bid",
+      "provider": "BlackRock",
+      "priority": 3,
+      "tags": [
+        "Fed",
+        "UST 10y",
+        "Inflation",
+        "Risk sentiment",
+        "Credit",
+        "Fiscal"
+      ],
+      "summary": "**Summary**\nBlackRock Investment Institute's Jean Boivin discusses the firm's 2027 outlook, arguing the AI-driven \"scarcity\" regime that reshaped markets over the last six years is now largely priced in, with the story shifting from infrastructure build-out to evidence of real economic adoption. This matters to a macro trader as it reframes the growth, rates and risk-sentiment backdrop for 2027, with implications for US duration, credit spreads and equity positioning that filter through to global risk appetite.\n\n**Key points**\n- AI capex expectations by 2030 roughly tripled from $2tn to $6tn in just 18 months, reflecting a one-way ramp in build-out expectations now largely priced into markets.\n- BlackRock expects US growth to slow from ~2.5-3% to a \"2% world\" in 2027 as the AI growth impulse fades and higher rates feed through to consumption, which could ease inflationary pressure.\n- BlackRock has shifted from six years of underweight duration on long-term US Treasuries to neutral, now looking for opportunities to add duration; short-term bonds are favored given attractive risk-reward.\n- Equity positioning shifts toward an \"anti-concentration\" overweight in US equities, favoring breadth/adoption plays (e.g., healthcare) over concentrated AI-builder mega-caps; selective opportunities seen in the middle of private credit, with spread widening tied to AI-sector borrowing.\n- Diversification between bonds and equities may be returning but is currently driven by AI-capex competition for capital rather than a genuine macro hedge; a real growth shock could restore the traditional negative correlation.\n\n**FX / rates implications**\n- US duration views turning more constructive (neutral from underweight) signals less one-way upward pressure on UST 10y yields, a potential tailwind for EM local-currency bonds and carry trades if US yields stabilize or ease into 2027.\n- A slower but still-positive (~2%) US growth path with easing inflation pressure supports a less hawkish Fed trajectory, generally USD-negative/EM-FX-supportive if realized, though the macro mix remains highly AI-capex dependent.\n- AI adoption becoming more geographically broad-based (vs. US/China-concentrated build-out) could widen the opportunity set and capital flows into other EM regions.\n\n**Watch list**\n- Evidence of real economic value/adoption of AI outside the \"builder\" companies — the key swing factor for growth, rates and equity leadership in 2027.\n- Credit spread widening in AI-linked borrowing as a signal of capital competition stress.\n- BlackRock's mid-2027 outlook update for a shift in the scarcity-versus-abundance narrative.",
+      "summarized_at": "2026-12-04T11:01:17.278312+00:00"
+    },
+    {
+      "title": "Indian Markets Take a Breather Ahead of RBI Policy",
+      "published": "Fri, 04 Dec 2026 09:00:00 +0530",
+      "url": "https://www.buzzsprout.com/1885786/episodes/20223008-indian-markets-take-a-breather-ahead-of-rbi-policy.mp3",
+      "feed": "Standard Chartered India - Money Insights",
+      "provider": "Standard Chartered",
+      "priority": 5,
+      "tags": [
+        "INR",
+        "USDINR",
+        "RBI",
+        "Fed",
+        "USD",
+        "DXY",
+        "UST 10y",
+        "Oil",
+        "Gold",
+        "Tariffs"
+      ],
+      "summary": "**Summary**\nThis Standard Chartered weekly wrap covers global and Indian markets ahead of the RBI's December 4 policy decision, with the rupee, bond yields and crude prices all under pressure from a firmer dollar and Middle East supply risks.\n\n**Key points**\n- US equities rallied hard (S&P 500 +5.6%, best since April 2025) on AI chip stock recovery; US core PCE inflation rose to 3.3% y/y (3-year high), Q3 GDP revised up to 4.3%.\n- Fed officials stayed hawkish via the Beige Book, though Treasury Secretary Bessent cautioned against a 50bp December cut; US 10-year yield flat near 4.93%, dollar up ~0.2%.\n- US imposed new tariffs: 20% on China, 15% on EU/Japan/South Korea; China extended critical materials export curb suspension to the US by 2 months.\n- US proposed an additional 25% tariff on Indian goods, potentially capped at 17% if a trade deal closes; Commerce Minister Goyal said a deal is near.\n- India flash composite PMI rose to 56.3 (manufacturing 9-month high of 56); forex reserves fell $4.4bn to ~$701bn; FPIs bought ~$16bn in November.\n- Nifty -0.8%, Sensex -0.7% on profit-booking and rising crude; IT outperformed (+4.3%), metals worst (-4.2%).\n\n**FX / rates implications**\n- INR weakened ~0.3% to ~93/USD on higher crude and a firmer dollar, reversing a fiscal-year high earlier in the week.\n- India 10Y G-Sec yield +8bp to ~7.27%, 5Y +10bp to ~7.04%, as crude spike and RBI food-price remarks stoked more aggressive hike concerns ahead of the December 4 decision.\n- Stronger USD/DXY and weak Chinese data pressured EM metals and base-metal currencies broadly.\n\n**Watch list**\n- RBI policy decision, December 4.\n- India Q2 (September quarter) GDP data.\n- India-US trade deal negotiations and tariff outcome (17% vs 25%).\n- Crude oil trajectory (~$95/bbl) amid Strait of Hormuz/Saudi infrastructure risk.",
+      "summarized_at": "2026-12-04T11:17:14.164200+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-04"
 }
