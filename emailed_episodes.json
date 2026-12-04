@@ -21300,8 +21300,15 @@
       "feed": "Financial Times Unhedged",
       "processed": "2026-12-03T21:32:13.374292+00:00",
       "episode_id": "b4e61c2815760796"
+    },
+    "fdf2c045b817cbc2": {
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/dd900a2f-0e05-4291-94c3-c8d7b19025b6.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "How Inflation and AI Could Shape Consumer Spending in 2027",
+      "feed": "Thoughts on the Market",
+      "processed": "2026-12-04T01:32:31.701357+00:00",
+      "episode_id": "fdf2c045b817cbc2"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-03T21:32:13.374356+00:00"
+  "last_updated": "2026-12-04T01:32:31.701392+00:00"
 }
