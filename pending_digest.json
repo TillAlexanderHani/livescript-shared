@@ -1,4 +1,75 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "The Week Ahead - The Chips are Down",
+      "published": "Fri, 04 Dec 2026 19:17:00 +0000",
+      "url": "https://traffic.libsyn.com/secure/nomurapodcasts/20261204_WeekAhead_192kbps.mp3?dest-id=2089145",
+      "feed": "Nomura - The Week Ahead",
+      "provider": "Nomura",
+      "priority": 5,
+      "tags": [
+        "USD",
+        "Fed",
+        "INR",
+        "RBI",
+        "RBA",
+        "RBNZ",
+        "AUD",
+        "NZD",
+        "ECB",
+        "EUR",
+        "Inflation",
+        "CPI",
+        "Rate hikes",
+        "UST 10y"
+      ],
+      "summary": "**Summary**\nNomura's Week Ahead covers a Fed hawkish repricing on hot inflation and resilient jobs, a surprise 50bp RBI hike with neutral guidance, and diverging RBA/RBNZ paths — all highly actionable for EM Asia rates and the broader USD/risk backdrop.\n\n**Key points**\n- US NFP undershot (~mid-double digits vs 80-90k consensus) but composition reflects a correction after overshoots; unemployment fell to 4%, jobless claims hit a six-decade low.\n- Nomura added a hike to its Fed call: now sees three more 25bp hikes (Dec, Jan, March) to 4.625%, driven by broadening/accelerating inflation (AI-linked goods, wage-sensitive services) and more hawkish Fed speak.\n- November CPI expected to soften to ~18-19bp m/m (core PCE ~25bp) but still well above 2% trend; Bank of Canada also seen hiking 25bp next week.\n- RBI delivered a surprise 50bp hike (jumbo, front-loaded) on upside food/core inflation surprises, but kept guidance neutral/data-dependent and signalled proactive liquidity support and easing of some FX-related regulatory measures; Nomura thinks the hiking cycle is now over as growth signals weaken into 2027.\n- RBA expected on hold (restrictive, cash rate 4.85%, highest in G10) with three cuts penciled in from August; RBNZ expected to hike 25bp to 3% with a possible hawkish tilt on currency/oil, terminal rate seen at 3.25%.\n- Europe: Spanish election shift to center-right (PP+Vox) seen as fiscal-consolidation positive; French polling shows a possible Le Pen vs. mainstream-candidate runoff, supporting French OAT-Bund spreads; ECB leadership changes (de Cos, Brunnermeier, Boone replacing Lane/Schnabel) seen as largely status quo.\n\n**FX / rates implications**\n- A more hawkish Fed path is USD-supportive broadly and a headwind for EM Asia/LATAM carry trades.\n- INR: RBI's jumbo hike plus FX-liquidity measures argues for near-term currency stabilization support, but a dovish growth outlook into 2027 caps further tightening.\n- AUD underperformance vs NZD likely to persist given RBA on hold/cutting bias vs RBNZ's residual hiking path.\n\n**Watch list**\n- Fed decision and US CPI next week; RBA and RBNZ rate decisions; Bank of Canada meeting; India growth/core inflation trajectory into Q1 2027.",
+      "summarized_at": "2026-12-05T01:07:36.480907+00:00"
+    },
+    {
+      "title": "Oil markets and real estate in 2027",
+      "published": "Fri, 04 Dec 2026 13:08:35 +0000",
+      "url": "https://media.transistor.fm/c91f0ed2/648aaf24.mp3",
+      "feed": "Capital Economics Weekly Briefing",
+      "provider": "Capital Economics",
+      "priority": 4,
+      "tags": [
+        "Brent",
+        "WTI",
+        "OPEC",
+        "Oil",
+        "LNG",
+        "Inflation",
+        "Fed",
+        "Risk sentiment",
+        "Geopolitics",
+        "Diesel/Crack spread"
+      ],
+      "summary": "**Summary**\nCapital Economics' weekly briefing covers the oil market outlook into 2027, OPEC's internal fracturing over Iraq's production quotas, and knock-on effects for inflation, central banks, and commercial real estate. For an EM FX/rates trader, the key signal is a forecast decline in Brent/WTI toward $70/barrel by end-2027 and growing structural fragility in OPEC's supply discipline, both of which feed into global inflation and risk-sentiment channels relevant to EM.\n\n**Key points**\n- Oil is currently just under $100/barrel; Capital Economics forecasts a fall to $70 by end-2027 as ship-to-ship transfers and bypass pipelines have normalized crude flows from the Middle East despite the ongoing Iran conflict; EIA says the global oil market returned to surplus in October.\n- OPEC's latest meeting failed to agree 2027 output policy; Iraq is pushing for a bigger production quota and has (denied) reports of considering leaving OPEC, following the UAE's earlier exit. US is reportedly encouraging both Iraq and Venezuela to leave OPEC.\n- Diesel/jet fuel and LNG remain far more supply-constrained than crude (LNG ~50-60% below pre-war levels; global LNG supply ~3-4% lower y/y) due to Qatari facility damage and Ukraine strikes on Russian refining infrastructure.\n- US gasoline and diesel added ~1ppt to headline PCE inflation over the past year; this is expected to fade to near-zero and later subtract up to 0.5ppt by mid-2027 as prices plateau/fall.\n- AI investment boom has offset much of the Iran-war drag on global growth; Korea and Taiwan exports have nearly doubled, and AI-related activity may account for a quarter to a third of US growth over the past year.\n\n**FX / rates implications**\n- Falling oil prices and easing diesel/LNG constraints support disinflation into 2027, a tailwind for DM and EM central banks (Fed, ECB) to continue or extend easing cycles — generally supportive of EM carry trades and risk appetite.\n- A weakening OPEC (Iraq/Venezuela friction) implies structurally higher but more volatile oil supply/prices going forward — a risk factor for oil-importing EM Asia (India, Philippines, Korea, Taiwan) inflation and current-account dynamics, while oil-exporting LATAM credits (Colombia, Mexico via Pemex exposure) face more volatile terms-of-trade swings.\n- European elections (France) flagged as a potential bond-market volatility trigger in 2027 — relevant for EUR and broader global risk sentiment transmission to EM.\n\n**Watch list**\n- OPEC cohesion: whether Iraq or Venezuela formally exit, and any lasting Iran diplomatic resolution that could accelerate normalization of crude/products flows.\n- Capital Economics' full \"World in 2027\" forecast release (Thursday).\n- Qatari LNG facility restoration timeline (up to 2-3 years for damaged capacity) and US LNG export growth as offsets.",
+      "summarized_at": "2026-12-05T01:10:55.368238+00:00"
+    },
+    {
+      "title": "PIMCO Perspectives: A Case for Peak Inflation",
+      "published": "Sat, 05 Dec 2026 00:34:00 -0000",
+      "url": "https://traffic.megaphone.fm/PACIFICINVESTMENTMANAGEMENTCOMPANYLLC2902893607.mp3",
+      "feed": "PIMCO Pod",
+      "provider": "PIMCO",
+      "priority": 3,
+      "tags": [
+        "Inflation",
+        "CPI",
+        "Fed",
+        "UST 10y",
+        "WTI",
+        "Brent",
+        "Tips",
+        "Carry",
+        "Risk sentiment",
+        "RBA"
+      ],
+      "summary": "**Summary**\nPIMCO argues inflation may be peaking and could surprise to the downside, challenging the consensus \"higher for longer\" narrative. The thesis rests on market-based inflation gauges, falling energy prices, and contained wage growth once adjusted for productivity — a framework directly relevant to rate-path expectations that anchor DM and EM yield curves alike.\n\n**Key points**\n- US TIPS breakevens have declined close to post-pandemic lows, while 5-year TIPS yields remain well above post-pandemic average (as of Dec 1), suggesting the drop reflects easing inflation compensation, not growth fears.\n- Unleaded gasoline is ~20% below recent highs; WTI forward curve for 2028-2029 sits in the mid-$60s vs spot near $87 (Dec 1, 2026).\n- San Francisco Fed's Inflation Shock Momentum Index (ISMI) has been negative for headline and core PCE for six straight months through October.\n- Jason Furman's productivity-adjusted unit labor cost gauge shows ~1.6% y/y growth through October 2026, below the Fed's 2% PCE target.\n- Australia case study: RBA hiked five times this year through November on sticky inflation, now markets price cuts next year as growth indicators weaken — a cautionary tale on over-tightening.\n\n**FX / rates implications**\n- If US disinflation materializes faster than priced, it supports the case for the Fed easing further, a dovish catalyst for USD/DXY softness and broadly supportive for EM carry trades and local-currency rates.\n- PIMCO explicitly flags EM: \"US disinflation alongside attractive real yields across many emerging markets may support local rates and select hard-currency credits\" — constructive for INR, IDR, MXN, BRL and other high-real-yield EM local bonds.\n- Lower US short/intermediate yields (2-5y favored by PIMCO) would compress UST-EM rate differentials less than feared, preserving carry appeal in EM Asia and LatAm.\n- Persistent US fiscal deficits and heavy sovereign issuance keep pressure on long-end UST yields, a risk factor for global term premia and EM long-end spillover.\n\n**Watch list**\n- US PCE/CPI prints and TIPS breakeven trends for confirmation of disinflation.\n- WTI/Brent spot vs. forward curve divergence as an inflation-expectations signal.\n- Fed policy signals on timing of rate cuts; RBA's trajectory as a precedent for other central banks easing after over-tightening.\n- Tariff and energy-shock risks that could reverse the disinflation thesis.",
+      "summarized_at": "2026-12-05T01:12:44.711684+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-05"
 }

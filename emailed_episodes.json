@@ -21412,8 +21412,36 @@
       "feed": "Global Data Pod",
       "processed": "2026-12-04T21:46:42.088863+00:00",
       "episode_id": "bb5fa70883088e4e"
+    },
+    "aa0f3577ba844fd6": {
+      "url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
+      "title": "How Warren Buffett actually got rich",
+      "feed": "Planet Money",
+      "processed": "2026-12-05T00:43:43.962995+00:00",
+      "episode_id": "aa0f3577ba844fd6"
+    },
+    "3e0787b4e78edf9b": {
+      "url": "https://traffic.libsyn.com/secure/nomurapodcasts/20261204_WeekAhead_192kbps.mp3?dest-id=2089145",
+      "title": "The Week Ahead - The Chips are Down",
+      "feed": "Nomura - The Week Ahead",
+      "processed": "2026-12-05T01:07:36.480907+00:00",
+      "episode_id": "3e0787b4e78edf9b"
+    },
+    "7312548fac7f6085": {
+      "url": "https://media.transistor.fm/c91f0ed2/648aaf24.mp3",
+      "title": "Oil markets and real estate in 2027",
+      "feed": "Capital Economics Weekly Briefing",
+      "processed": "2026-12-05T01:10:55.368238+00:00",
+      "episode_id": "7312548fac7f6085"
+    },
+    "396dd35f70213cd3": {
+      "url": "https://traffic.megaphone.fm/PACIFICINVESTMENTMANAGEMENTCOMPANYLLC2902893607.mp3",
+      "title": "PIMCO Perspectives: A Case for Peak Inflation",
+      "feed": "PIMCO Pod",
+      "processed": "2026-12-05T01:12:44.711684+00:00",
+      "episode_id": "396dd35f70213cd3"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-04T21:46:42.088917+00:00"
+  "last_updated": "2026-12-05T01:12:44.711727+00:00"
 }
