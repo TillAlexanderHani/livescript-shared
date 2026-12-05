@@ -131,6 +131,54 @@
       ],
       "summary": "**Summary**\nThis is a corporate/structured finance podcast covering hedge fund job losses from European government bond trades, record dollar and euro hybrid bond issuance, and UK securitization reform. The content is dominated by primary/credit market microstructure rather than EM FX or broad macro drivers, giving it limited direct relevance to an EM FX/rates trader, though the OAT/French fiscal angle and Fed path commentary have tangential macro read-through.\n\n**Key points**\n- Roughly 50 hedge fund traders (including at Brevan Howard and Vatrine/Variation) were let go after losses on leveraged long positions in front-end French OAT paper amid widening driven by French budget uncertainty and upcoming presidential elections; some face non-compete clauses up to 15 months.\n- Dollar bond issuance (IG corporate/FIG ex-EM) broke above $2 trillion for the first time in 2026, up from $1.66 trillion last year, driven by AI capex/hyperscaler and data-center related industrial issuance (+62% YoY); growth expected to continue into 2027.\n- A banker quoted expects the Fed funds rate to reach 4.5-4.75% by the April meeting, with the market split on whether that marks the cycle peak before cuts.\n- Euro hybrid capital issuance hit a record >€51bn in 2026 (~30% above 2025, above the prior 2020 record), driven by utilities (~€20bn, capex supercycle for grid/energy transition) and growing US corporate hybrid issuance (~€6bn) after Moody's raised equity credit treatment.\n- UK PRA/FCA published near-final securitization rules simplifying reporting templates and allowing L-shaped risk retention structures, diverging from EU rules post-Brexit.\n\n**FX / rates implications**\n- French OAT spread widening and hedge fund deleveraging reflect ongoing European sovereign fiscal/political risk (budget, elections) that could spill into EUR volatility and periphery/core spreads, relevant background for global risk sentiment but not directly EM.\n- The cited Fed funds rate path (peaking ~4.5-4.75% around April before a possible cutting cycle) is a modest data point for USD/DXY and UST yield trajectory, with indirect carry implications for EM Asia/LATAM FX if the Fed pivots to cuts later in 2027.\n- Diversification of Yankee/European issuers into dollar and other currency markets due to European political volatility (French and Italian elections) is a minor signal of flight from EUR-denominated risk.\n\n**Watch list**\n- French presidential election and budget negotiations as a driver of OAT spreads and EUR sentiment.\n- Fed's April 2027 meeting as a potential rate-cycle peak/pivot point.\n- Italian election and broader European political calendar in 2027 affecting euro credit and FX issuance flows.",
       "summarized_at": "2026-12-05T03:29:18.813248+00:00"
+    },
+    {
+      "title": "Global commodities and the outlook Down Under",
+      "published": "Fri, 04 Dec 2026 07:10:17 GMT",
+      "url": "https://sphinx.acast.com/p/open/s/64db93c01796c400110e0ce3/e/6b12675bc67dfb838060d20e/media.mp3",
+      "feed": "Under the Banyan Tree (HSBC Global Research)",
+      "provider": "HSBC Global Research",
+      "priority": 4,
+      "tags": [
+        "Oil",
+        "Brent",
+        "WTI",
+        "Copper",
+        "Iron Ore",
+        "Lithium",
+        "Agri",
+        "Inflation",
+        "RBA",
+        "China",
+        "Fertilizer",
+        "Risk sentiment"
+      ],
+      "summary": "**Summary**\nHSBC's chief Australia/NZ and global commodities economist Paul Bloxham discusses how oil, metals and agri markets absorbed the Middle East conflict shock, and what weak commodity income means for Australia's growth and rate path. Relevant to EM traders via the global inflation, China-demand and risk channels that spill into EM Asia/LATAM.\n\n**Key points**\n- Oil avoided a 1970s-style OPEC shock mainly via inventory drawdowns: US drew down the Strategic Petroleum Reserve (now near statutory lower limits) and China cut crude imports/refining before recently rebuilding them.\n- Refined products (diesel, naphtha, gasoline) are tighter than crude; crack spreads have blown out due to Middle East refining damage and Ukrainian strikes on Russian diesel refineries.\n- Inventories are now low, creating an eventual rebuild dynamic that puts a floor under prices even if geopolitical tensions ease — pre-war price levels unlikely soon.\n- Copper remains resilient despite AI-trade wobbles, driven by structural supply constraints plus AI/data-center and electrification demand; iron ore and coking coal weak on China property malaise and “past peak steel” (2021 peak).\n- Agri/food: ~30% of global fertilizer comes from the Middle East; fertilizer disruption plus El Niño (dry India monsoon, Indonesia wildfires, Philippines drought) point to lagged upside risk to agricultural prices into 2027.\n- Australia: RBA hiked five times this year (most aggressive globally) on persistent above-target inflation; housing cooling fast on rate-sensitive variable mortgages (~90%) and May budget tax changes curbing investor demand.\n\n**FX / rates implications**\n- Sticky refined-product and food inflation argues against a quick global disinflation trade, supporting a higher-for-longer rates/USD backdrop that pressures EM carry trades.\n- Weak iron ore/coking coal and China property drag reinforce soft China growth read-through, a headwind for EM Asia exporters (IDR, KRW) tied to China demand; resilient copper supports CLP, PEN.\n- El Niño-driven agri/fertilizer risk is a watch factor for India (INR) and broader EM food-inflation exposure.\n\n**Watch list**\n- US SPR approaching statutory floor; China crude import trend (inventory rebuild signal).\n- Crack spread levels and diesel prices as consumer-facing inflation proxy.\n- El Niño progression and its lagged impact on 2026-27 agricultural yields/fertilizer costs.",
+      "summarized_at": "2026-12-05T08:31:27.992085+00:00"
+    },
+    {
+      "title": "What If The Fed Is Very Hawkish Next Week?",
+      "published": "Fri, 04 Dec 2026 15:39:00 -0000",
+      "url": "https://traffic.megaphone.fm/ALFINVESTMENTSTRATEGYBV4036661292.mp3",
+      "feed": "Macro Trading Floor",
+      "provider": "At Any Rate",
+      "priority": 4,
+      "tags": [
+        "USD",
+        "Fed",
+        "FOMC",
+        "DXY",
+        "EUR",
+        "EURUSD",
+        "UST 10y",
+        "Risk sentiment",
+        "Carry",
+        "Gold",
+        "S&P 500",
+        "Inflation"
+      ],
+      "summary": "**Summary**\nAlfonso Piccatello and Brent Donnelly debate whether next week's FOMC meeting will deliver a hawkish surprise, driving continued dollar strength even as EUR/USD positioning has failed to keep pace with the dollar's strong momentum. They also dig into Bitcoin's selloff on post-quantum encryption fears and the growing fragility of AI-capex-driven equity earnings.\n\n**Key points**\n- Dollar momentum is very strong (7-8/10) across currencies, but positioning is flat to opposite (minus 3 to plus 3), an unusual divergence attributed to non-price-sensitive EUR selling (Sinofi €10bn M&A flow, Yankee bond issuance hedging, real-money rebalancing on equity weakness).\n- January FOMC meeting alone is priced at only 19bp; Piccatello expects a hawkish dot plot (3-4 hikes next year) given a 1.1-1.2 job-openings-to-unemployed ratio, 4.1% unemployment, and core inflation 130bp above target.\n- Donnelly flags his own mistaken 2018-19 pivot analogy; unlike then, the Fed hasn't actually hiked net in 12 months, so there's less room for a dovish flip.\n- AI capex funding needs ~$1.7tn next year (~$800bn debt/equity funded, ~4% of GDP), comparable to dot-com-era 5% of GDP — a risk to equity earnings (E) if financial conditions tighten.\n- Bitcoin sold off sharply on NSA/White House/Cloudflare post-quantum encryption warnings; gold rallied instead, showing idiosyncratic de-correlation from broader risk/dollar moves.\n\n**FX / rates implications**\n- A hawkish Fed signalling a January hike could push EUR/USD toward 1.05 (vs ~1.08 now) and extend broad dollar strength (DXY), a key headwind for EM Asia and LATAM carry trades via higher UST yields and tighter global financial conditions.\n- Trend-following dollar strength (long USD/CHF, USD/CAD, AUD per skew/RSI signals) implies continued EM FX pressure until a hawkish Fed outcome is priced in or a growth scare triggers a reversal (flagged possible by Q1-Q2 2027).\n\n**Watch list**\n- FOMC decision and dot plot next week; January 27 meeting; any Fed commentary on financial conditions tightening.",
+      "summarized_at": "2026-12-05T08:37:58.949128+00:00"
     }
   ],
   "last_digest_date": "2026-12-05"

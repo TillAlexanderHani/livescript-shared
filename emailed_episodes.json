@@ -21461,8 +21461,22 @@
       "feed": "The GlobalCapital Podcast",
       "processed": "2026-12-05T03:29:18.813248+00:00",
       "episode_id": "f68ccfd7db08edee"
+    },
+    "ddd11a9b4f4c8912": {
+      "url": "https://sphinx.acast.com/p/open/s/64db93c01796c400110e0ce3/e/6b12675bc67dfb838060d20e/media.mp3",
+      "title": "Global commodities and the outlook Down Under",
+      "feed": "Under the Banyan Tree (HSBC Global Research)",
+      "processed": "2026-12-05T08:31:27.992085+00:00",
+      "episode_id": "ddd11a9b4f4c8912"
+    },
+    "0db40a99b205d674": {
+      "url": "https://traffic.megaphone.fm/ALFINVESTMENTSTRATEGYBV4036661292.mp3",
+      "title": "What If The Fed Is Very Hawkish Next Week?",
+      "feed": "Macro Trading Floor",
+      "processed": "2026-12-05T08:37:58.949128+00:00",
+      "episode_id": "0db40a99b205d674"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-05T03:29:18.813289+00:00"
+  "last_updated": "2026-12-05T08:37:58.949172+00:00"
 }
