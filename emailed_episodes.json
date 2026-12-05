@@ -21440,8 +21440,29 @@
       "feed": "PIMCO Pod",
       "processed": "2026-12-05T01:12:44.711684+00:00",
       "episode_id": "396dd35f70213cd3"
+    },
+    "5fd050f511536586": {
+      "url": "https://mcdn.podbean.com/mf/web/hbacntnfez7t7kyv/Weekender_KAL-1-5H3MXS58_04Dec26.mp3",
+      "title": "Global Data Pod Weekender: What we’re given",
+      "feed": "Global Data Pod",
+      "processed": "2026-12-05T03:17:17.161588+00:00",
+      "episode_id": "5fd050f511536586"
+    },
+    "264b1fa9ef2bfc5b": {
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/49c785eb-a652-4bcf-a74d-f1d78be15c4c/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=49c785eb-a652-4bcf-a74d-f1d78be15c4c&feed=tc4zxWgX",
+      "title": "AI Sell-Off, Quantum Cyber Risks and Bitcoin Breaks Below $50K",
+      "feed": "CNBC - The Exchange",
+      "processed": "2026-12-05T03:24:23.344453+00:00",
+      "episode_id": "264b1fa9ef2bfc5b"
+    },
+    "f68ccfd7db08edee": {
+      "url": "https://cohst.app/pdcst/3P9U9X/www.buzzsprout.com/1811593/episodes/20225738-hire-a-hedgie.mp3",
+      "title": "Hire a hedgie",
+      "feed": "The GlobalCapital Podcast",
+      "processed": "2026-12-05T03:29:18.813248+00:00",
+      "episode_id": "f68ccfd7db08edee"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-05T01:12:44.711727+00:00"
+  "last_updated": "2026-12-05T03:29:18.813289+00:00"
 }
