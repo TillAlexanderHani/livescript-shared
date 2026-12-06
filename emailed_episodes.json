@@ -21503,8 +21503,15 @@
       "feed": "The Americas Quarterly Podcast",
       "processed": "2026-12-06T08:25:35.806303+00:00",
       "episode_id": "5083def4871a6d40"
+    },
+    "893a4791d0df3902": {
+      "url": "https://sphinx.acast.com/p/open/s/664394a442f6710013618119/e/6b11bd284d6d9e58123a361a/media.mp3",
+      "title": "Is France heading for a debt crisis? With Alexandra Roulet",
+      "feed": "The Economics Show",
+      "processed": "2026-12-06T18:22:45.110884+00:00",
+      "episode_id": "893a4791d0df3902"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-06T08:25:35.806349+00:00"
+  "last_updated": "2026-12-06T18:22:45.110927+00:00"
 }
