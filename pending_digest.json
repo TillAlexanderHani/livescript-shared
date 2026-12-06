@@ -1,4 +1,27 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "Colombia's Bumpy Honeymoon",
+      "published": "Thu, 03 Dec 2026 14:00:00 -0500",
+      "url": "https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/2066030/episodes/20220777-colombia-s-bumpy-honeymoon.mp3",
+      "feed": "The Americas Quarterly Podcast",
+      "provider": "Americas Quarterly",
+      "priority": 3,
+      "tags": [
+        "COP",
+        "Colombia",
+        "Fiscal",
+        "Sovereign debt",
+        "IMF",
+        "Credit",
+        "BanRep",
+        "Brazil",
+        "Elections",
+        "Risk sentiment"
+      ],
+      "summary": "**Summary**\nColombia's fiscal position has deteriorated sharply under new conservative president Abelardo de la Espriella, with the 2026 deficit projected to hit 9% of GDP — Latin America's worst outside Brazil — threatening a sovereign debt sustainability crisis and prompting IMF engagement. This matters for EM credit and LATAM sovereign risk pricing beyond Colombia's borders.\n\n**Key points**\n- Colombia's fiscal deficit will close 2025 near 8% of GDP and could exceed 9% in 2026 without new measures, the largest in the country's history, versus a historical 2-4% range.\n- Local-currency bond yields fell from ~15% to 11.7% after de la Espriella's June election win on hopes of a 40% government spending cut, but have since risen back to ~13% as that promise proved unrealistic.\n- A watered-down fiscal rescue bill aims to cut the deficit only from 9% to 7%, with VAT expansion and personal income tax reforms already stripped out amid political resistance.\n- The economy is growing only ~2%, driven by unsustainable consumption while investment lags — a composition analysts call unsustainable.\n- The IMF is set to begin negotiations for a program worth roughly $15 billion; terms are expected to be contentious.\n- Security incidents (toll booth attacks, drone strikes on infrastructure) continue despite the president's high-profile security focus, with foreign-financed criminal groups increasingly using drones.\n\n**FX / rates implications**\n- COP sovereign curve: yields already reversed roughly half their post-election rally (15%→11.7%→13%), signaling bondholders are losing patience; further deficit slippage could repeat Brazil-style risk premium repricing and warrants caution on COP local bonds.\n- Comparisons to Brazil's fiscal trajectory suggest spillover risk for LATAM sovereign credit spreads broadly if Colombia fails to secure IMF backing or Congress waters down the fiscal bill further.\n- Trump administration's political alignment with de la Espriella could soften IMF program conditionality — a factor to monitor for COP risk premium.\n\n**Watch list**\n- Colombian Congress's final vote on the fiscal rescue bill, expected before the holiday break.\n- IMF program negotiations and conditions attached to a potential ~$15 billion facility.\n- COP local bond yield trajectory as a real-time gauge of investor confidence (currently ~13%).",
+      "summarized_at": "2026-12-06T08:25:35.806303+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-06"
 }
