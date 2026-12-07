@@ -21517,8 +21517,22 @@
       "feed": "The Indicator (Planet Money)",
       "processed": "2026-12-07T09:03:09.490693+00:00",
       "episode_id": "0fa5aa12d925dd6d"
+    },
+    "0a82dd5b6c76c226": {
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/286e821c-2407-41ff-888c-b51900416d42/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+      "feed": "Odd Lots (Bloomberg)",
+      "processed": "2026-12-07T23:33:58.989388+00:00",
+      "episode_id": "0a82dd5b6c76c226"
+    },
+    "2e51d779463e8820": {
+      "url": "https://traffic.megaphone.fm/BLM6375944186.mp3",
+      "title": "Credit Crunch: HighVista’s Chan on Beautifully Inefficient Ponds",
+      "feed": "Bloomberg FICC Focus",
+      "processed": "2026-12-07T23:41:59.085119+00:00",
+      "episode_id": "2e51d779463e8820"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-07T09:03:09.490735+00:00"
+  "last_updated": "2026-12-07T23:41:59.085161+00:00"
 }

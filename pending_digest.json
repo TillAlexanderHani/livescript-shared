@@ -1,24 +1,4 @@
 {
-  "episodes": [
-    {
-      "title": "What the CVS breakup tells us about the state of healthcare",
-      "published": "Mon, 07 Dec 2026 08:00:00 +0000",
-      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d571532d-cf9e-44d1-a254-4aecf46a8aea/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d571532d-cf9e-44d1-a254-4aecf46a8aea&feed=IFy3imsg&t=podcast&e=nx-s1-6063632&p=510325&d=536&size=8586202",
-      "feed": "The Indicator (Planet Money)",
-      "provider": "NPR",
-      "priority": 2,
-      "tags": [
-        "Healthcare",
-        "M&A",
-        "Equities",
-        "Conglomerate discount",
-        "Regulation",
-        "Insurance",
-        "Corporate break-up"
-      ],
-      "summary": "**Summary**\nCVS Health, one of the world's ten largest companies by revenue, is splitting into two separate companies — spinning off its roughly 9,000-store retail pharmacy business from its insurance-related operations (Aetna, the third-largest US health insurer, and Caremark, a major pharmacy benefit manager). This is a US corporate-structure and healthcare-sector story with no direct EM FX/rates transmission, but it's useful as a read on US corporate finance trends, regulatory pressure on healthcare conglomerates, and the conglomerate-discount dynamic playing out across sectors.\n\n**Key points**\n- CVS spent over $100 billion over two decades building vertical integration across pharmacies, insurance, PBMs, primary care (Oak Street Health) and home health (Signify Health, together roughly $19 billion).\n- The \"front door\" vertical-integration strategy, which mirrored rival UnitedHealth Group's model, failed to deliver expected value; CVS shares hit a 10-year low by end-2024 before partially recovering.\n- Bipartisan US regulatory pressure (Senators Warren and Hawley; state laws in Arkansas and Tennessee) targets pharmacy/PBM ownership structures, which CVS cites as a driver of the breakup.\n- Academics (Wharton, Yale) cite the \"conglomerate discount\" — breakups often unlock shareholder value even without cutting costs for consumers; comparisons drawn to Kellogg's and GE's prior split-ups.\n- Experts remain skeptical the breakup will lower US healthcare costs or insurance premiums, which are set to rise again next year.\n\n**FX / rates implications**\n- None directly for EM FX/rates; this is a US domestic healthcare/corporate-structure story with no USD, Fed, Treasury, or commodity linkage discussed.\n\n**Watch list**\n- Execution and timeline of the CVS spin-off; potential precedent for further large US healthcare conglomerate breakups, relevant mainly to US large-cap equity sentiment rather than EM macro.",
-      "summarized_at": "2026-12-07T09:03:09.490693+00:00"
-    }
-  ],
-  "last_digest_date": "2026-12-07"
+  "episodes": [],
+  "last_digest_date": "2026-12-08"
 }
