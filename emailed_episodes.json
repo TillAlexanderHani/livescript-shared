@@ -21538,8 +21538,50 @@
       "feed": "The Indicator (Planet Money)",
       "processed": "2026-12-08T11:29:00.898282+00:00",
       "episode_id": "c77ea68fcf5b7e9d"
+    },
+    "1ed30bfc2d22b4d5": {
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/2c4d3cd2-25e1-4925-a9e1-70164534d84e.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "Asia’s $16 Trillion Investment Boom",
+      "feed": "Thoughts on the Market",
+      "processed": "2026-12-08T21:36:03.660856+00:00",
+      "episode_id": "1ed30bfc2d22b4d5"
+    },
+    "59d9647f2df758ea": {
+      "url": "https://mcdn.podbean.com/mf/web/a2dzim36k4ujvuia/GDP_08Dec26_KAL-1-RM3Z16W3.mp3",
+      "title": "Global Data Pod: EM Edge Stress testing the outlook",
+      "feed": "Global Data Pod",
+      "processed": "2026-12-08T21:39:01.252038+00:00",
+      "episode_id": "59d9647f2df758ea"
+    },
+    "381e2ea8c3940abf": {
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/432af541-45a5-4a11-b501-4e84ca57c7b4/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=432af541-45a5-4a11-b501-4e84ca57c7b4&feed=tc4zxWgX",
+      "title": "Fed Decision Setup, AI Trade Risks and Crypto Quantum Fears",
+      "feed": "CNBC - The Exchange",
+      "processed": "2026-12-08T21:44:13.947945+00:00",
+      "episode_id": "381e2ea8c3940abf"
+    },
+    "530e854e6c603d40": {
+      "url": "https://rss.art19.com/episodes/0306a290-3334-4678-8407-40da4b5abf06.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "What Does China Want from AI? Kristy Loke on the Race That Isn't",
+      "feed": "Sinica Podcast (China)",
+      "processed": "2026-12-08T22:03:59.413775+00:00",
+      "episode_id": "530e854e6c603d40"
+    },
+    "df269afdb1565c61": {
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b186c81d4f11e3b9bcbb66b/media.mp3",
+      "title": "Market Huangst",
+      "feed": "Financial Times Unhedged",
+      "processed": "2026-12-08T22:07:15.704425+00:00",
+      "episode_id": "df269afdb1565c61"
+    },
+    "1896224428610d7a": {
+      "url": "https://traffic.megaphone.fm/PACIFICINVESTMENTMANAGEMENTCOMPANYLLC9555434943.mp3",
+      "title": "The Credit Market Lens: How Stressed Are the Weakest Credit Markets?",
+      "feed": "PIMCO Pod",
+      "processed": "2026-12-08T22:08:37.609707+00:00",
+      "episode_id": "1896224428610d7a"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-08T11:29:00.898321+00:00"
+  "last_updated": "2026-12-08T22:08:37.609753+00:00"
 }

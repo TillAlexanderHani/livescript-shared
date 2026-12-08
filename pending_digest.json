@@ -1,23 +1,4 @@
 {
-  "episodes": [
-    {
-      "title": "Will Anthropic and OpenAI be able to build a moat?",
-      "published": "Tue, 08 Dec 2026 08:00:00 +0000",
-      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/aa555475-0c8e-45a9-862c-078f3bbb0102/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=aa555475-0c8e-45a9-862c-078f3bbb0102&feed=IFy3imsg&t=podcast&e=nx-s1-6068274&p=510325&d=543&size=8703669",
-      "feed": "The Indicator (Planet Money)",
-      "provider": "NPR",
-      "priority": 2,
-      "tags": [
-        "AI",
-        "CapEx",
-        "Tech equities",
-        "Consumer",
-        "Competition",
-        "Pricing"
-      ],
-      "summary": "**Summary**\nThis Planet Money/Indicator episode explores whether AI companies like OpenAI and Anthropic can build durable competitive advantages (\"moats\"), drawing on ideas from author Morgan Housel. The core argument: unlike classic moat businesses (Coca-Cola, Snickers), large language models face fast-moving competition, easy user switching, and constant reinvention, making it hard to lock in pricing power.\n\n**Key points**\n- OpenAI's Sam Altman envisions intelligence becoming a metered utility like electricity or water, implying commoditization rather than premium branding.\n- OpenAI cut pricing on one of its models by 80% just three weeks after launch, illustrating aggressive discounting across the industry.\n- Housel compares the AI buildout to the US airline industry: airlines lost roughly $60bn (2009 dollars) on domestic flights between 1979-2009 due to weak competitive advantages and thin margins despite huge capital expenditure.\n- The thesis: value from major innovations (airlines, and potentially AI) tends to accrue to consumers rather than the companies funding the capex, with many AI firms risking poor returns on massive data-center and infrastructure investment while one or two winners may emerge.\n\n**FX / rates implications**\nNo direct read-through to EM FX, rates, or central-bank policy. The episode's relevance to a macro trader is indirect at best: it speaks to the sustainability of AI-driven capex spending (data centers, infrastructure), a theme tied to US tech earnings, equity valuations, and corporate credit issuance that could eventually feed into broader risk sentiment and Treasury supply/demand dynamics if capex is debt-funded at scale. No mention of the Fed, DXY, Treasuries, oil, or any EM currency/central bank.\n\n**Watch list**\n- Broader AI capex trends and financing (equity vs. debt) as a potential driver of US corporate credit spreads and tech-sector equity risk, which can spill into global risk sentiment relevant to EM flows.",
-      "summarized_at": "2026-12-08T11:29:00.898282+00:00"
-    }
-  ],
-  "last_digest_date": "2026-12-08"
+  "episodes": [],
+  "last_digest_date": "2026-12-09"
 }
