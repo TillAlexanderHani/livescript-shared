@@ -21608,8 +21608,22 @@
       "feed": "Asia Climate Finance Podcast",
       "processed": "2026-12-09T06:23:46.315401+00:00",
       "episode_id": "de48f9b9d24724c0"
+    },
+    "e92a469e20b3b3c9": {
+      "url": "https://traffic.libsyn.com/secure/treasurycast/ElevenLabs_0519_INNO26_Joubaud.mp3?dest-id=1534493",
+      "title": "Staying Power: How Factoring is Keeping Ahead of the Curve",
+      "feed": "TMI TreasuryCast (HSBC Treasury Beyond Borders inside)",
+      "processed": "2026-12-09T12:02:26.698515+00:00",
+      "episode_id": "e92a469e20b3b3c9"
+    },
+    "a65031fcccd06966": {
+      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/8fffed2f-790d-411f-8109-7170bdb270fd/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=8fffed2f-790d-411f-8109-7170bdb270fd&feed=IFy3imsg&t=podcast&e=nx-s1-6069926&p=510325&d=569&size=9113248",
+      "title": "Would you let an AI agent read your emails to save $54?",
+      "feed": "The Indicator (Planet Money)",
+      "processed": "2026-12-09T12:16:54.285679+00:00",
+      "episode_id": "a65031fcccd06966"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-09T06:23:46.315438+00:00"
+  "last_updated": "2026-12-09T12:16:54.285728+00:00"
 }
