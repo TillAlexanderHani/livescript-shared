@@ -21594,8 +21594,22 @@
       "feed": "Bloomberg FICC Focus",
       "processed": "2026-12-09T00:45:30.398347+00:00",
       "episode_id": "d1fa6808d9dbd18a"
+    },
+    "38092a1488a3b0f6": {
+      "url": "https://sphinx.acast.com/p/acast/s/behindthemoney/e/6b18141cd4f11e3b9b9c15f2/media.mp3",
+      "title": "How Isabella of Castile made Spain a global financial power",
+      "feed": "Financial Times Behind the Money (Macro)",
+      "processed": "2026-12-09T06:20:26.299865+00:00",
+      "episode_id": "38092a1488a3b0f6"
+    },
+    "de48f9b9d24724c0": {
+      "url": "https://op3.dev/e/https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/1951932/episodes/20146987-ep98-asia-s-energy-transition-active-climate-finance-with-karine-hirn.mp3",
+      "title": "Ep98 Asia's Energy Transition: Active Climate Finance with Karine Hirn",
+      "feed": "Asia Climate Finance Podcast",
+      "processed": "2026-12-09T06:23:46.315401+00:00",
+      "episode_id": "de48f9b9d24724c0"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-09T00:45:30.398392+00:00"
+  "last_updated": "2026-12-09T06:23:46.315438+00:00"
 }
