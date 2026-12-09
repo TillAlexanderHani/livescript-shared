@@ -1,4 +1,49 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "Can Brazil Capture the Next Commodity Super-Cycle Live Event",
+      "published": "Wed, 9 Dec 2026 00:00:00 +0000",
+      "url": "https://dts.podtrac.com/redirect.mp3/cdn.simplecast.com/media/audio/transcoded/911da7df-97ee-4074-95b8-cb7db4fd953e/f16f4497-1462-46a1-9e27-57c332c5c121/episodes/audio/group/79b54499-6b05-411d-9547-a4f5cf69c917/group-item/b13f193d-5a09-4184-a8c5-96669a94f7f4/128_default_tc.mp3?aid=rss_feed&feed=QXaWSc4o",
+      "feed": "The HC Commodities Podcast",
+      "provider": "HC Group",
+      "priority": 2,
+      "tags": [
+        "Brazil",
+        "BRL",
+        "Commodities",
+        "Iron Ore",
+        "Copper",
+        "Agriculture",
+        "LNG",
+        "China",
+        "Trade"
+      ],
+      "summary": "**Summary**\nA panel discussion recorded at an HC Group event in Sao Paulo examines whether Brazil can capture the next commodity super-cycle, covering agriculture, mining, power and hydrocarbons. While largely a structural/long-term industry discussion rather than a trading signal, it offers useful context on Brazil's commodity export dependence, China linkages, and infrastructure bottlenecks relevant to BRL's terms-of-trade sensitivity.\n\n**Key points**\n- Brazil is #1 global exporter of coffee, soybean, sugar and oranges, with commodity production rising from ~250m to ~350m tons over five years; agriculture is ~25% of GDP.\n- Brazil exports 80% of certain agricultural output (e.g. soybean) to China, creating strategic dependence; biofuels (biodiesel, corn ethanol) seen as a diversification/value-add opportunity.\n- Chinese investment in Brazilian mining and port/infrastructure has surged over five years amid demand for critical minerals and copper; iron ore quality is high but local processing capacity is lacking (raw minerals shipped to China, finished goods bought back).\n- Power sector renewables (>80% of mix, 200GW+ new renewable capacity) face severe curtailment (Neoenergia estimates R$15bn+ losses from curtailment in one year) due to transmission bottlenecks and distributed generation growth outpacing load growth; a 19GW capacity auction was held in March to add dispatchable power.\n- Brazil imports LNG at record prices despite being a large gas producer, as only ~30% of produced gas is utilized; Bolivia's gas exports to Brazil have collapsed from 30-40m to 13m cubic meters/day (projected 5m by 2030), while Argentina (Vaca Muerta) has reversed pipeline flows to supply Brazil.\n- Panelists cite bureaucracy, tax complexity, licensing and logistics/ports/roads as the main constraints on realizing Brazil's commodity potential.\n\n**FX / rates implications**\n- Structural commodity export strength (ag, iron ore, copper) underpins Brazil's trade balance and is a medium-term BRL support factor, though the discussion is thematic rather than tied to near-term price catalysts.\n- Rising Chinese capital inflows into Brazilian mining/infrastructure could support FDI-driven BRL flows independent of rate differentials.\n- Data center/hyperscale power demand and distributed generation buildout are framed as a long-term investment theme (cheap power, land in Brazil's Northeast) that could draw further foreign capital into Brazil.\n\n**Watch list**\n- Brazilian tax and regulatory reform progress (mentioned as ongoing) affecting investment inflows.\n- Bolivia gas supply trajectory to Brazil (toward 5m cubic meters/day by 2030) and LNG import reliance.\n- Capacity auctions and curtailment policy fixes in the power sector as a signal of infrastructure reform pace.",
+      "summarized_at": "2026-12-09T00:35:42.733142+00:00"
+    },
+    {
+      "title": "All Options Considered: Bloomberg Volatility Forum NYC 2026 - Part II",
+      "published": "Tue, 08 Dec 2026 11:45:00 -0000",
+      "url": "https://traffic.megaphone.fm/BLM6862611674.mp3",
+      "feed": "Bloomberg FICC Focus",
+      "provider": "Bloomberg Intelligence",
+      "priority": 4,
+      "tags": [
+        "Fed",
+        "FOMC",
+        "CPI",
+        "Inflation",
+        "Credit",
+        "VIX",
+        "S&P 500",
+        "Fiscal",
+        "Tariffs",
+        "Risk sentiment",
+        "Carry"
+      ],
+      "summary": "**Summary**\nRecorded at Bloomberg's Nov 10 2026 Volatility Forum, this episode features two panels: quant/systematic investing (QIS) strategists on crowding and portfolio construction, and a macro-regimes panel on AI, concentration, and fiscal risk. While equity/vol-market focused, the macro discussion carries direct implications for global risk appetite, the Fed path, and credit conditions that transmit to EM.\n\n**Key points**\n- Panelists flagged a hotter-than-expected CPI print and Fed funds futures pricing 100% probability of an additional hike by year-end, despite NFP beating expectations and unemployment near 4%.\n- Fed (under Governor Worsh) has delivered only 25bp of hikes this year despite hawkish rhetoric; panelists warn delayed tightening builds a \"powder keg\" risk of larger future moves.\n- Long-short equity and credit strategies were identified as the most crowded trades, driving the Oct/Nov NASDAQ selloff (VIX still stayed under 30 despite the stress); long-long correlation within pair trades has collapsed from ~80% to near zero/negative, signaling flow- rather than fundamentals-driven moves.\n- Credit spreads have widened broadly on AI/data-center financing concerns (hyperscaler-to-neocloud contract risk), with one panelist calling French OAT spreads \"a disaster\" amid rising sovereign issuance competing with AI-related credit.\n- US household balance sheet ($195tn, ~70tn in equities) creates a reflexive wealth-to-consumption channel; panelists worry an equity drawdown could rapidly dampen consumption and capex.\n\n**FX / rates implications**\n- A confirmed Fed hike alongside hot CPI would support USD/DXY and pressure UST yields higher, a headwind for EM carry trades (INR, IDR, PHP, MXN, BRL) via higher US real rates and tighter global liquidity.\n- Widening credit spreads and AI-financing stress are early risk-off signals; sustained equity/credit deterioration would spill into broader risk sentiment, pressuring high-beta EM FX and widening EM sovereign spreads.\n- Discussion of US fiscal spending (not revenue) as the real deficit risk, plus prior Fed/Treasury signaling that equity selloffs help disinflate, underscores two-way risk for UST yields that EM rates desks should track.\n\n**Watch list**\n- FOMC decision and dot plot by year-end (100% hike priced per Fed funds futures).\n- Credit spread trajectory in AI-adjacent issuers and sovereign (French OAT) markets as a risk-sentiment gauge.\n- Retail/margin leverage unwind and further long-short equity deleveraging as a catalyst for broader correlated risk-off moves.",
+      "summarized_at": "2026-12-09T00:45:30.398347+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-09"
 }
