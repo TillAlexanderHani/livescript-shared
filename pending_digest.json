@@ -1,4 +1,76 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "What surprised us (other than AI) in 2026?",
+      "published": "Thu, 10 Dec 2026 07:34:10 GMT",
+      "url": "https://sphinx.acast.com/p/open/s/64db93c01796c400110e0ce3/e/6b1a55f872638297bd709e97/media.mp3",
+      "feed": "Under the Banyan Tree (HSBC Global Research)",
+      "provider": "HSBC Global Research",
+      "priority": 5,
+      "tags": [
+        "INR",
+        "CNY",
+        "IDR",
+        "PHP",
+        "MYR",
+        "KRW",
+        "Oil",
+        "Brent",
+        "El Niño",
+        "Fiscal",
+        "Inflation",
+        "Growth"
+      ],
+      "summary": "**Summary**\nHSBC's Fred and Harold review 2026's biggest macro surprises in Asia (deliberately excluding AI): the region's resilience to a major oil price shock, a record El Niño's muted impact on food prices, and an unexpected contraction in Chinese fiscal spending. For an EM trader, these are key inputs into growth and inflation surprises that have kept Asian assets more resilient than consensus expected.\n\n**Key points**\n- Oil prices spiked sharply in March on Middle East tensions, but global and Asian growth held up far better than economists forecast.\n- India grew 7.9% y/y in Q3 despite its traditional oil sensitivity, helped by efficiency gains and a growing services sector.\n- Asia's energy mix has shifted hard toward renewables: 92% of India's new power capacity this year was renewable; China installed more solar than the US total; EV/truck electrification in China could displace ~1mn b/d of crude demand.\n- A record ('super') El Niño peaked in late November, but global food prices haven't spiked yet — though Indonesia/Malaysia drought and India rain shortfalls caused localized hardship, with risk of lagged effects in ~6 months.\n- China's fiscal policy was a drag, not a boost, on growth in 2026 — spending fell, tax revenue rose, confounding expectations of stimulus; households hoard a record ~$24tn in savings, with retail sales contracting even as travel (Malaysia, Korea) and medical tourism pick up.\n\n**FX / rates implications**\n- India's oil-resilience and strong growth print support INR and reduce the case for aggressive RBI easing on oil-driven inflation fears.\n- Absence of a China fiscal boost argues for continued PBoC accommodation and caution on CNY/CNH strength; weak retail sales signal soft domestic demand.\n- Reduced China oil import sensitivity lowers the pass-through of oil spikes to Asian current accounts and currencies generally.\n\n**Watch list**\n- Lagged El Niño effects on food inflation over the next ~6 months, particularly India, Indonesia, Malaysia.\n- Signs of Chinese fiscal stimulus reversal in 2027 and household savings deployment.",
+      "summarized_at": "2026-12-10T10:02:13.894320+00:00"
+    },
+    {
+      "title": "The most important number in the economy is acting weird right now",
+      "published": "Wed, 09 Dec 2026 08:00:00 +0000",
+      "url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427",
+      "feed": "Planet Money",
+      "provider": "NPR",
+      "priority": 4,
+      "tags": [
+        "UST 10y",
+        "Fed",
+        "USD",
+        "DXY",
+        "Inflation",
+        "Oil",
+        "Brent",
+        "WTI",
+        "Risk sentiment",
+        "Carry"
+      ],
+      "summary": "**Summary**\nThis Planet Money episode dissects why the US 10-year Treasury yield spiked to 5.3% in October 2026 before settling back near 5%, the highest levels in two decades. As the global benchmark for long-term borrowing costs, moves in this rate ripple through mortgage rates, corporate credit, and — critically for an EM trader — the discount rate applied to EM assets and the relative attractiveness of USD carry versus local-market yield.\n\n**Key points**\n- 10-year UST yield started 2026 near 4%, spiked to over 5.3% in October amid a bond selloff, and has since eased back to roughly 5%.\n- TIPS market data shows the move is NOT driven by inflation expectations — breakevens stayed flat even as nominal yields rose.\n- AI-related corporate borrowing (~$680bn in 2026) is too small relative to multi-trillion dollar Treasury issuance to directly crowd out government borrowing, per the Treasury Borrowing Advisory Committee's (TBAC) November report; however, AI-driven optimism about future growth may be pushing up the neutral rate (R-star).\n- Oil price spikes (notably tied to Strait of Hormuz tensions and October ship attacks) correlated tightly with 10-year yield moves — markets are pricing in Fed rate hikes to fight oil-driven inflationary pressure, not inflation itself.\n- Term premium (extra compensation for locking up money long-term) has risen amid elevated macro uncertainty — pandemic, tariffs, Iran war, Ukraine war, and growing US debt load — though credit default swap pricing shows no acute loss of confidence in US creditworthiness.\n- The subsequent AI-stock selloff drove a flight to safety back into Treasuries, pulling yields down from their October peak.\n\n**FX / rates implications**\n- Higher UST yields and term premium support a stronger USD/DXY and tighten financial conditions for EM, pressuring high-beta EM FX (IDR, PHP, ZAR-like, BRL) and raising the bar for EM carry trades.\n- Oil-driven UST yield moves are a key transmission channel to watch for EM oil importers (India, Indonesia, Philippines, Turkey) via import bills and inflation, versus EM oil exporters (Mexico, Colombia) which benefit from higher crude.\n- Elevated term premium/uncertainty argues for wider EM sovereign spreads and more volatile capital flows; safe-haven UST demand on risk-off (AI selloff) episodes can briefly ease EM funding pressure.\n\n**Watch list**\n- Strait of Hormuz/Middle East escalation risk and its pass-through to Brent/WTI and UST yields.\n- TBAC quarterly reports and Treasury refunding announcements for fresh guidance on issuance and term premium.\n- AI capex/credit cycle and any further equity drawdowns that could trigger safe-haven UST rallies (lower yields, softer USD).",
+      "summarized_at": "2026-12-10T10:09:05.549417+00:00"
+    },
+    {
+      "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+      "published": "Thu, 10 Dec 2026 09:00:00 +0000",
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/587b26f7-970f-4b72-90db-b51b0142968b/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "feed": "Odd Lots (Bloomberg)",
+      "provider": "Bloomberg",
+      "priority": 4,
+      "tags": [
+        "Fed",
+        "FOMC",
+        "Inflation",
+        "CPI",
+        "PCE",
+        "USD",
+        "DXY",
+        "UST 10y",
+        "Tariffs",
+        "Copper",
+        "Aluminum",
+        "WTI",
+        "Risk sentiment"
+      ],
+      "summary": "**Summary**\nBloomberg Economics chief US economist Anna Wong details the Bloomberg Price Project (BPP), a high-frequency alternative CPI built from 100+ data sources covering 87% of the CPI basket, and unpacks what's really driving the current US inflation picture ahead of the Fed decision. The discussion matters to EM traders because the Fed's hike/hold calculus and the unusual core PCE-core CPI gap (3.3% vs 2.6%) directly shape USD and UST trajectories that transmit into EM FX and rates.\n\n**Key points**\n- Episode airs the day after a Fed meeting where a hike was widely expected; some Fed members argued for a 50bp hike while Governor Warsh cited trimmed-mean measures showing less severe breadth.\n- BPP's November nowcast: core CPI month-on-month +0.1%, headline -0.2%; year-on-year core 3.1% vs official (still above official, down from 4.7% y/y in October).\n- AI-driven inflation is concentrated in the \"computer software\" CPI line (SD cards/storage), which has ~1.2% weight in PCE but near-zero in CPI, explaining the historic PCE-CPI divergence.\n- Diesel/freight costs, not tariffs, are now driving price increases in tools, hardware and major appliances; tariff pass-through peaked in October 2025 and has since faded.\n- Aluminum and copper are in a fourth successive supply-shock wave (tariffs, China export quotas, Iran war, AI data-center demand), correlating with the ISM price index.\n- BPP's granular trimmed-mean (20,000 categories) shows inflation at 2.0%, versus Cleveland Fed's trimmed mean (45 categories) at 2.9%.\n\n**FX / rates implications**\n- A Fed still weighing a 50bp hike against evidence that AI-driven inflation may be a measurement artifact (SD card weighting) is a key swing factor for USD/DXY and UST yields, with direct knock-on for EM Asia and LATAM carry trades.\n- Confirmation that tariff pass-through has already peaked and faded removes one hawkish narrative, while persistent metals (copper/aluminum) inflation tied to AI capex keeps commodity-linked EM currencies (CLP, PEN, BRL, COP) in focus.\n- Tightening financial conditions in AI infrastructure credit markets could pre-empt the need for aggressive Fed tightening, a dovish offset worth watching for EM risk appetite.\n\n**Watch list**\n- November US CPI release (Thursday, Dec 10) and the preceding FOMC decision outcome.\n- Next BPP update cycle and divergence between core CPI/PCE as AI-related SD card and memory-chip pricing evolves.\n- Aluminum/copper price moves tied to China export quotas and AI data-center demand as a proxy for metals-driven ISM price pressure.",
+      "summarized_at": "2026-12-10T10:13:04.896192+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-10"
 }
