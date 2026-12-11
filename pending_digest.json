@@ -1,4 +1,21 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "Less red tape for the grid, no more TikTok for the kids, and a crazy eBay bid",
+      "published": "Fri, 11 Dec 2026 08:00:00 +0000",
+      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/67921109-eaa1-4f79-b1ee-242fc3ca22be/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=67921109-eaa1-4f79-b1ee-242fc3ca22be&feed=IFy3imsg&t=podcast&e=nx-s1-6072957&p=510325&d=533&size=8531449",
+      "feed": "The Indicator (Planet Money)",
+      "provider": "NPR",
+      "priority": 2,
+      "tags": [
+        "S&P 500",
+        "Risk sentiment",
+        "Fiscal",
+        "Tariffs"
+      ],
+      "summary": "**Summary**\nThis is a light weekly roundup (The Indicator, NPR) with little direct EM FX/rates content. The main macro-adjacent item is a US permitting reform bill aimed at speeding grid and data-centre build-out. The rest covers Australia's under-16 social media ban and a GameStop/eBay auction stunt.\n\n**Key points**\n- The hosts note the US market had a rough day the previous day. No figures or drivers were given.\n- The bipartisan American Affordability and Jobs Act is a permitting bill. Highways can take 8-10 years to permit, and data centres take more than four years on average to connect to the grid. The Sunzia transmission line in New Mexico took nearly 20 years to permit.\n- The bill would require data-centre operators to pay for the grid upgrades they need. Those costs currently fall on ratepayers.\n- Rhodium Group's Ben King estimates the bill cuts electricity bills by roughly $50-80 a year by 2040.\n- Australia's under-16 social media ban cut usage from about 86% to 81.5% of kids over a four-week period. The UK plans a similar ban starting next May.\n- GameStop's eBay auction of the Game Informer vault (14,000+ collectibles) hit a $100m bid, which is eBay's site maximum. GameStop made an SEC filing linking its post to its earlier buyout offer for eBay, which eBay did not take seriously.\n\n**FX / rates implications**\n- The read-through to EM FX is weak and indirect. Faster grid and data-centre build-out supports the US AI capex and power-demand theme, which matters for risk sentiment, US equities and US growth.\n- Cheaper long-run US power costs are a minor disinflation factor. The effect is small and long-dated, so it has no near-term impact on Fed pricing or UST yields.\n- The US equity drawdown mentioned is the only near-term risk-sentiment signal. It is unquantified, so treat it as a minor risk-off input for carry in EM Asia and LATAM.\n\n**Watch list**\n- Congressional progress on the permitting bill.\n- Whether US equity weakness continues, as a risk-sentiment gauge for EM carry.\n- GameStop/eBay M&A developments, which are idiosyncratic and not an EM driver.",
+      "summarized_at": "2026-12-11T08:45:09.173131+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-11"
 }
