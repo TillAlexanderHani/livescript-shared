@@ -21713,8 +21713,78 @@
       "feed": "Reuters Econ World",
       "processed": "2026-12-10T10:17:45.585003+00:00",
       "episode_id": "7652bc815736ec61"
+    },
+    "7d99f84c384348e0": {
+      "url": "https://mcdn.podbean.com/mf/web/q9m9xwe96nr6mjg2/AAR_Downie_121026_KAL-1-Q3BBST0S.mp3",
+      "title": "US CPI & TIPS: You can check out any time you like, but...",
+      "feed": "At Any Rate Podcast",
+      "processed": "2026-12-11T02:55:33.155879+00:00",
+      "episode_id": "7d99f84c384348e0"
+    },
+    "145a3037fbd99282": {
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/81744f46-3793-478d-ae14-681ba9b28787.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "The Fed's Path to More Hikes",
+      "feed": "Thoughts on the Market",
+      "processed": "2026-12-11T02:56:51.501554+00:00",
+      "episode_id": "145a3037fbd99282"
+    },
+    "2c4707217d09e3c5": {
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/56624bf7-df90-403f-8534-946271634a5c/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=56624bf7-df90-403f-8534-946271634a5c&feed=tc4zxWgX",
+      "title": "Fed Decision Countdown: Rate Hike, AI Security and Trade Tensions",
+      "feed": "CNBC - The Exchange",
+      "processed": "2026-12-11T03:00:27.608520+00:00",
+      "episode_id": "2c4707217d09e3c5"
+    },
+    "c3be27840a0300ff": {
+      "url": "https://traffic.megaphone.fm/CLS9020335976.mp3",
+      "title": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
+      "feed": "Invest Like the Best",
+      "processed": "2026-12-11T03:09:19.183710+00:00",
+      "episode_id": "c3be27840a0300ff"
+    },
+    "a288a13c0d43bc4d": {
+      "url": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/7wfizfuq2uynm59z/Macrovoices-2026-11-10-Jim-Bianco.mp3",
+      "title": "MacroVoices #562 Jim Bianco: Where The Risk Are: FOMC, Encryption, Gold and France",
+      "feed": "Macro Voices",
+      "processed": "2026-12-11T03:14:59.888566+00:00",
+      "episode_id": "a288a13c0d43bc4d"
+    },
+    "467824e4ed72c7a3": {
+      "url": "https://mcdn.podbean.com/mf/web/ds7r3z9vq6wx8nzw/Podcast_12-10-26.mp3",
+      "title": "December WASDE: The calm before the storm?",
+      "feed": "McKeany-Flavell Hot Commodity Podcast",
+      "processed": "2026-12-11T03:16:20.223601+00:00",
+      "episode_id": "467824e4ed72c7a3"
+    },
+    "14f57089f17fff11": {
+      "url": "https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/2066030/episodes/20254926-chile-why-jose-antonio-kast-has-struggled.mp3",
+      "title": "Chile: Why José Antonio Kast Has Struggled",
+      "feed": "The Americas Quarterly Podcast",
+      "processed": "2026-12-11T03:19:41.147157+00:00",
+      "episode_id": "14f57089f17fff11"
+    },
+    "499313b6d30e843d": {
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b1af7d4dec3a773ed0889d5/media.mp3",
+      "title": "Unhedged Live: Lessons from 2026",
+      "feed": "Financial Times Unhedged",
+      "processed": "2026-12-11T03:22:21.177449+00:00",
+      "episode_id": "499313b6d30e843d"
+    },
+    "32e986ee7edf4c18": {
+      "url": "https://traffic.megaphone.fm/PACIFICINVESTMENTMANAGEMENTCOMPANYLLC6369602549.mp3",
+      "title": "A Hawkish Fed Meets a Peaking Economy?",
+      "feed": "PIMCO Pod",
+      "processed": "2026-12-11T03:23:15.286542+00:00",
+      "episode_id": "32e986ee7edf4c18"
+    },
+    "b7ca2a6511d147b6": {
+      "url": "https://traffic.libsyn.com/secure/franklintempletontalkingmarkets/FT_Podcast_AOR_December_2026_v4.mp3?dest-id=584964",
+      "title": "Anatomy of a Recession: Two Engines Still Driving Growth",
+      "feed": "Talking Markets with Franklin Templeton",
+      "processed": "2026-12-11T03:25:20.594914+00:00",
+      "episode_id": "b7ca2a6511d147b6"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-10T10:17:45.585051+00:00"
+  "last_updated": "2026-12-11T03:25:20.594951+00:00"
 }
