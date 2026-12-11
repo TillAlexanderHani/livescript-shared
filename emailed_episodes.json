@@ -21783,8 +21783,22 @@
       "feed": "Talking Markets with Franklin Templeton",
       "processed": "2026-12-11T03:25:20.594914+00:00",
       "episode_id": "b7ca2a6511d147b6"
+    },
+    "cdfc7e74ae5545c9": {
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD2075357863.mp3",
+      "title": "Is the Bond Market Ready for More Rate Hikes?",
+      "feed": "Goldman Sachs The Markets",
+      "processed": "2026-12-11T06:50:37.903418+00:00",
+      "episode_id": "cdfc7e74ae5545c9"
+    },
+    "478d556b4db8707a": {
+      "url": "https://sphinx.acast.com/p/open/s/664394a442f6710013618119/e/6b1b1395418afd86e0ef450d/media.mp3",
+      "title": "Keeping Europe steady. With Christine Lagarde",
+      "feed": "The Economics Show",
+      "processed": "2026-12-11T06:53:40.220392+00:00",
+      "episode_id": "478d556b4db8707a"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-11T03:25:20.594951+00:00"
+  "last_updated": "2026-12-11T06:53:40.220440+00:00"
 }
