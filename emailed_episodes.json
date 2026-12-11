@@ -21818,8 +21818,36 @@
       "feed": "Odd Lots (Bloomberg)",
       "processed": "2026-12-11T11:22:41.011397+00:00",
       "episode_id": "8c53d5d91bd84315"
+    },
+    "911a784d180db422": {
+      "url": "https://traffic.megaphone.fm/ALFINVESTMENTSTRATEGYBV3754498356.mp3",
+      "title": "Warsh Likes Tighter Financial Conditions: What About Your Portfolio?",
+      "feed": "Macro Trading Floor",
+      "processed": "2026-12-11T15:55:12.784248+00:00",
+      "episode_id": "911a784d180db422"
+    },
+    "f190d39a1e1fde7f": {
+      "url": "https://traffic.libsyn.com/secure/macrohive/MH_w_SUTTLE_.mp3?dest-id=1929056",
+      "title": "Ep. 388: Phil Suttle on 40 Years of Global Macro, Capital Flows, and the 2027 Economic Outlook",
+      "feed": "Macro Hive Conversations",
+      "processed": "2026-12-11T16:01:50.890318+00:00",
+      "episode_id": "f190d39a1e1fde7f"
+    },
+    "2fde5e69b9bdd7bd": {
+      "url": "https://traffic.libsyn.com/secure/nomurapodcasts/YA27_GLOBAL_192kbps.mp3?dest-id=2089145",
+      "title": "The Year Ahead - Global Macro Outlook 2027",
+      "feed": "Nomura - The Week Ahead",
+      "processed": "2026-12-11T16:04:45.701374+00:00",
+      "episode_id": "2fde5e69b9bdd7bd"
+    },
+    "b60ab177e5f13a31": {
+      "url": "https://media.transistor.fm/b32428b8/b356f826.mp3",
+      "title": "Biggest events of 2026",
+      "feed": "Capital Economics Weekly Briefing",
+      "processed": "2026-12-11T16:07:53.276397+00:00",
+      "episode_id": "b60ab177e5f13a31"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-11T11:22:41.011438+00:00"
+  "last_updated": "2026-12-11T16:07:53.276437+00:00"
 }
