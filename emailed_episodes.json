@@ -21846,8 +21846,57 @@
       "feed": "Capital Economics Weekly Briefing",
       "processed": "2026-12-11T16:07:53.276397+00:00",
       "episode_id": "b60ab177e5f13a31"
+    },
+    "2f4d7a3130ab9176": {
+      "url": "https://mcdn.podbean.com/mf/web/zpxm5qk9cyu8waj2/AARFXMW261211_KAL-1-3DKRN0S7.mp3",
+      "title": "Global FX: The latest on the dollar march higher and the FX vol response; G10 CB wrap-up",
+      "feed": "At Any Rate Podcast",
+      "processed": "2026-12-12T02:53:24.326850+00:00",
+      "episode_id": "2f4d7a3130ab9176"
+    },
+    "1c7b2059ce102567": {
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/15f92b45-e7f5-4775-bf44-24c4b585536d.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "South Korea’s Next Act After Chip Boom",
+      "feed": "Thoughts on the Market",
+      "processed": "2026-12-12T02:54:13.047383+00:00",
+      "episode_id": "1c7b2059ce102567"
+    },
+    "3bc23ea98e6af9da": {
+      "url": "https://mcdn.podbean.com/mf/web/dsr36mxsrbzecy5n/Weekender_KAL-1-B5B1LLI5_11Dec26.mp3",
+      "title": "Global Data Pod Weekender: It takes a steady hand",
+      "feed": "Global Data Pod",
+      "processed": "2026-12-12T02:58:08.140460+00:00",
+      "episode_id": "3bc23ea98e6af9da"
+    },
+    "53987d93221a5ddd": {
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/25221756-8985-43b0-ba1c-e60ec0b9ed7a/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=25221756-8985-43b0-ba1c-e60ec0b9ed7a&feed=tc4zxWgX",
+      "title": "AI Data Center Scare, Nvidia Fallout and the Fed’s Hawkish Shift",
+      "feed": "CNBC - The Exchange",
+      "processed": "2026-12-12T03:02:27.586432+00:00",
+      "episode_id": "53987d93221a5ddd"
+    },
+    "70f7a6959dfe51ed": {
+      "url": "https://cohst.app/pdcst/3P9U9X/www.buzzsprout.com/1811593/episodes/20259324-globalcapital-s-review-2026-outlook-2027.mp3",
+      "title": "GlobalCapital's Review 2026 | Outlook 2027",
+      "feed": "The GlobalCapital Podcast",
+      "processed": "2026-12-12T03:08:43.930316+00:00",
+      "episode_id": "70f7a6959dfe51ed"
+    },
+    "f49d80ddf80bce3f": {
+      "url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619",
+      "title": "Beach houses are falling into the ocean. And you’re paying for it",
+      "feed": "Planet Money",
+      "processed": "2026-12-12T03:11:48.372335+00:00",
+      "episode_id": "f49d80ddf80bce3f"
+    },
+    "4ff5841f871454f7": {
+      "url": "https://traffic.megaphone.fm/BLM2249889194.mp3",
+      "title": "Macro Matters: BI’s Jersey on Fed Policy and 2027 Rates Outlook",
+      "feed": "Bloomberg FICC Focus",
+      "processed": "2026-12-12T03:13:32.869549+00:00",
+      "episode_id": "4ff5841f871454f7"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-11T16:07:53.276437+00:00"
+  "last_updated": "2026-12-12T03:13:32.869594+00:00"
 }
