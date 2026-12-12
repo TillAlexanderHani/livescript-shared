@@ -21895,8 +21895,15 @@
       "feed": "Bloomberg FICC Focus",
       "processed": "2026-12-12T03:13:32.869549+00:00",
       "episode_id": "4ff5841f871454f7"
+    },
+    "d6ab992da4d46e1d": {
+      "url": "https://traffic.megaphone.fm/BLM7224254722.mp3",
+      "title": "State of Distressed: Kirkland’s Sussberg on Debtor Aims, Tactics",
+      "feed": "Bloomberg FICC Focus",
+      "processed": "2026-12-12T11:42:32.024127+00:00",
+      "episode_id": "d6ab992da4d46e1d"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-12T03:13:32.869594+00:00"
+  "last_updated": "2026-12-12T11:42:32.024166+00:00"
 }

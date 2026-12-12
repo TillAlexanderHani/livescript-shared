@@ -1,4 +1,25 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "State of Distressed: Kirkland’s Sussberg on Debtor Aims, Tactics",
+      "published": "Sat, 12 Dec 2026 11:00:00 -0000",
+      "url": "https://traffic.megaphone.fm/BLM7224254722.mp3",
+      "feed": "Bloomberg FICC Focus",
+      "provider": "Bloomberg Intelligence",
+      "priority": 3,
+      "tags": [
+        "Credit",
+        "High Yield",
+        "Distressed Debt",
+        "Risk sentiment",
+        "Fed",
+        "Carry",
+        "Tariffs",
+        "S&P 500"
+      ],
+      "summary": "**Summary**\nBloomberg Intelligence's December 2026 State of Distressed podcast covers rising US stress in high yield, plus restructuring practice trends from the Beard Group conference and an interview with Kirkland's Josh Sussberg. It is credit-specific, with no EM FX or rates content. For an EM trader it is a read on late-cycle US credit stress and risk appetite, which can feed into USD and carry sentiment.\n\n**Key points**\n- The distressed HY inventory rose $17bn in November to $127bn, a $55bn three-month jump and the steepest since July 2022. The distress ratio rose a full point to 8.3%, a 42-month high. HY yields are about 8.56%, near three-year highs.\n- The HY index is roughly flat YTD. CCC and lower are down about 21-22% and CCCs are down about 6%, so the weakness sits in the tail.\n- Practitioners expect restructuring activity to stay elevated for 24-36 months. The drivers are higher-for-longer rates, the maturity wall (the first one to hit in a high-rate regime) and AI disruption, especially of SaaS. Distress is concentrated in residential solar, building products, SaaS and alcohol.\n- Sussberg noted rising interest rates and record consumer debt. He expects activity to have picked up in recent months and to stay busy into 2027.\n- Private credit is handing over keys outside Chapter 11, so some distress is not showing up in the numbers.\n- Restructuring is moving toward cooperative LMEs and offshore routes (UK schemes recognised via Chapter 15).\n- Case updates: Optimum faces a Dec 16 grace-period expiry after skipping about $102.5mn of coupons. Getty's confirmation hearing moved to Dec 17. Air Baltic got 76.4% consent for priming. QVC trades at distressed levels despite 0.9x net leverage. Gol's Second Circuit appeal on opt-out third-party releases is pending, with a ruling expected around mid-2027.\n\n**FX / rates implications**\n- Widening HY stress and a late-cycle credit signal point to a risk-off tail for carry trades. That would support USD and weigh on high-beta EM FX (MXN, BRL, KRW, INR).\n- Rates were described as rising, which keeps pressure on refinancing costs and EM funding conditions.\n\n**Watch list**\n- Dec 16: Optimum grace-period expiry and cross-default risk\n- Dec 16-17: Getty confirmation hearing\n- HY distress ratio and CCC spreads\n- Second Circuit ruling on Gol, mid-2027",
+      "summarized_at": "2026-12-12T11:42:32.024127+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-12"
 }
