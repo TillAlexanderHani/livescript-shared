@@ -21902,8 +21902,15 @@
       "feed": "Bloomberg FICC Focus",
       "processed": "2026-12-12T11:42:32.024127+00:00",
       "episode_id": "d6ab992da4d46e1d"
+    },
+    "6fd076876f77d0af": {
+      "url": "https://traffic.libsyn.com/secure/ea0f0fdd-2944-4ff3-8a00-704e8c67d58b/CGSP_-_Karthik_Sankaran_and_Dan_Ford.mp3?dest-id=4287628",
+      "title": "A Look at US-China Roles in the Global Energy System, Eight Months Into the Iran War",
+      "feed": "The China-Global South Podcast",
+      "processed": "2026-12-14T07:19:08.438118+00:00",
+      "episode_id": "6fd076876f77d0af"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-12T11:42:32.024166+00:00"
+  "last_updated": "2026-12-14T07:19:08.438160+00:00"
 }
