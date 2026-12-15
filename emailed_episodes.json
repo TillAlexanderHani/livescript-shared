@@ -21972,8 +21972,15 @@
       "feed": "Bloomberg FICC Focus",
       "processed": "2026-12-15T13:41:42.548383+00:00",
       "episode_id": "5a3f48dc73453f2e"
+    },
+    "b5909c078676111a": {
+      "url": "https://www.buzzsprout.com/2374938/episodes/20277334-nicaragua-a-dictatorship-built-to-last.mp3",
+      "title": "Nicaragua: A Dictatorship Built to Last?",
+      "feed": "Horizontes de Latinoamérica (S&P Global)",
+      "processed": "2026-12-15T15:51:33.906063+00:00",
+      "episode_id": "b5909c078676111a"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-15T13:41:42.548429+00:00"
+  "last_updated": "2026-12-15T15:51:33.906200+00:00"
 }
