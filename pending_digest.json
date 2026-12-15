@@ -1,45 +1,4 @@
 {
-  "episodes": [
-    {
-      "title": "Lina Khan on the Right Way to Regulate AI",
-      "published": "Mon, 14 Dec 2026 09:00:00 +0000",
-      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/27b6cda6-59be-434d-a67a-b51d014ebb2d/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-      "feed": "Odd Lots (Bloomberg)",
-      "provider": "Bloomberg",
-      "priority": 2,
-      "tags": [
-        "Tariffs",
-        "Risk sentiment",
-        "Credit",
-        "Fiscal"
-      ],
-      "summary": "**Summary**\nOdd Lots live interview with Lina Khan, former FTC chair and now head of the New York City Economic Development Corporation, on AI and antitrust policy. It is mostly about tech regulation, not markets. The link to an EM FX/rates book is weak: it touches AI-bubble risk and US policy toward Nvidia and China chip exports.\n\n**Key points**\n- Khan says AI labs don't need an antitrust exemption to discuss safety. She cites decade-old FTC/DOJ guidance that industry cybersecurity and safety cooperation ordinarily doesn't breach antitrust law.\n- She rejects the Trump administration's \"national champion\" argument for going easy on Nvidia, OpenAI and Anthropic. She points to the AT&T case and Japan's national-champion experience as evidence that coddling monopolies hurts innovation.\n- Nvidia is described as having been \"supposedly sidestepping export controls\". She also says a prior-administration DOJ probe looked at CUDA lock-in.\n- Khan says Google used its search monopoly to push publishers on AI training opt-outs. She adds that legacy tech cross-investments (Microsoft/OpenAI, Amazon and Google/Anthropic) raise competition concerns.\n- She says the current FTC/DOJ has moved to a \"pay-to-play, more corrupt\" system, beyond antitrust theory.\n- She sets out two toolkits for AI: competitive markets, or a public-utility approach (structural separation, non-discrimination, interoperability), applied layer by layer.\n- On an AI bubble bursting, she says the policy response will matter. Past crashes were followed by acquisitions that consolidate markets, so a burst could leave the big incumbents bigger.\n- NYC's economic development is shifting from tax breaks to public equity stakes. Examples include roughly $30m into an NYU quantum lab for a 15% share of IP revenue, plus board seats in a Vanderbilt deal.\n\n**FX / rates implications**\n- The channel is indirect, through US tech and AI equity sentiment. Concentration in AI and Nvidia drives S&P 500 risk appetite, which feeds into EM carry and USD demand.\n- Export-control enforcement and Nvidia-China tensions are a tail risk for Asian tech exporters, such as KRW and TWD.\n\n**Watch list**\n- Congressional scrutiny of Nvidia and export-control enforcement.\n- Policy response to any AI-valuation correction, including M&A approvals.",
-      "summarized_at": "2026-12-14T09:50:17.928237+00:00"
-    },
-    {
-      "title": "Credit Crunch: White Oak’s Hakkak on Lending to the Real Economy",
-      "published": "Mon, 14 Dec 2026 11:30:00 -0000",
-      "url": "https://traffic.megaphone.fm/BLM7608083797.mp3",
-      "feed": "Bloomberg FICC Focus",
-      "provider": "Bloomberg Intelligence",
-      "priority": 3,
-      "tags": [
-        "Credit",
-        "Private credit",
-        "Direct lending",
-        "Fed",
-        "UST",
-        "SOFR",
-        "Inflation",
-        "S&P 500",
-        "Tariffs",
-        "Fiscal",
-        "Risk sentiment",
-        "Banks"
-      ],
-      "summary": "**Summary**\nBloomberg Intelligence's Credit Crunch interviews Andre Hakak, co-founder and CEO of White Oak Global Advisors, a non-bank lender to small and middle-market US companies. It is a view from the real economy on private credit pricing, borrower stress and too much capital chasing too few deals. It is useful context for credit and risk appetite. It has no direct EM content.\n\n**Key points**\n- White Oak has deployed over $20bn since 2007. It lends to non-sponsored companies through asset-based lending, leasing and term loans, with loan losses under 12bp, including through the GFC, COVID and the tariff shocks.\n- Hakak says market spreads are mispriced because there is too much capital and too few deals. His example: a 425bp spread on a credit was taken out by a bank at 200bp. If SOFR fell to 2% and spreads were 450bp, the 6.5% all-in yield would not pay for the risk.\n- Borrowers' cost of debt is at an all-time high and cash flows are strained. Diesel and gasoline costs have roughly doubled, and food and healthcare costs are rising. He says borrowers cut capex and growth spending, and some skip borrowing because the cost exceeds ROE.\n- Excluding the Magnificent Seven, he says the S&P 500 is not doing as well as the headline index suggests. He sees a gap between stock market performance and the real economy.\n- He cites a large defined-benefit plan asking for 14-15% from credit, which he calls equity-like risk. He says investors expecting 10% net from senior secured loans are unrealistic.\n- He cites shipping costs up fivefold and transport insurance up tenfold, which supports reshoring of US manufacturing.\n- He says banks are retaining large profits, with 2025-26 net income largely undistributed and able to be levered about 10x. He also sees a fast-growing US deficit supported by the government's taxing power.\n\n**FX / rates implications**\n- The tone points to late-cycle US credit, with stretched pricing and cash-flow pressure on leveraged borrowers. Credit-spread widening would be a risk-off channel for high-beta EM FX such as MXN, BRL, KRW and INR.\n- Reshoring and tariff-related supply-chain risk are a medium-term headwind for EM Asia export hubs. The podcast names Southeast Asia and China.\n- The deficit concern is a background risk for UST term premium and the USD.\n\n**Watch list**\n- Direction of SOFR and the Fed path.\n- US private-credit spreads and direct-lending loss rates.\n- Energy and diesel prices.\n- Tariff effects on borrowers.",
-      "summarized_at": "2026-12-14T15:05:35.368219+00:00"
-    }
-  ],
-  "last_digest_date": "2026-12-14"
+  "episodes": [],
+  "last_digest_date": "2026-12-15"
 }

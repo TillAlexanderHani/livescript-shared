@@ -21930,8 +21930,29 @@
       "feed": "Bloomberg FICC Focus",
       "processed": "2026-12-14T15:05:35.368219+00:00",
       "episode_id": "1a68a5f3fd066914"
+    },
+    "275af7b77731612b": {
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/7a311812-0e1a-4ab0-973b-7667eff4dc16.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "A New Chance to Buy the Dip",
+      "feed": "Thoughts on the Market",
+      "processed": "2026-12-15T07:05:36.389788+00:00",
+      "episode_id": "275af7b77731612b"
+    },
+    "f51dc92dd0e1a6db": {
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD5188834367.mp3",
+      "title": "Finding Balance and Opportunity in a More Demanding Market",
+      "feed": "Goldman Sachs Exchanges",
+      "processed": "2026-12-15T07:09:06.057883+00:00",
+      "episode_id": "f51dc92dd0e1a6db"
+    },
+    "f355226d763cdaed": {
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/807b4d76-460b-48b3-a2d2-731b629c665b/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=807b4d76-460b-48b3-a2d2-731b629c665b&feed=tc4zxWgX",
+      "title": "Growth is the New Value, Oracle Earnings and G20 Stakes",
+      "feed": "CNBC - The Exchange",
+      "processed": "2026-12-15T07:14:39.025683+00:00",
+      "episode_id": "f355226d763cdaed"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-14T15:05:35.368261+00:00"
+  "last_updated": "2026-12-15T07:14:39.025715+00:00"
 }
