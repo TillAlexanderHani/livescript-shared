@@ -21979,8 +21979,22 @@
       "feed": "Horizontes de Latinoamérica (S&P Global)",
       "processed": "2026-12-15T15:51:33.906063+00:00",
       "episode_id": "b5909c078676111a"
+    },
+    "2ad1c17759cb4c37": {
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/76b81217-ac71-4553-97a2-1b1ef00cc3cd/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=76b81217-ac71-4553-97a2-1b1ef00cc3cd&feed=tc4zxWgX",
+      "title": "Oracle’s Rally, Sticky Inflation and a Bank Bull",
+      "feed": "CNBC - The Exchange",
+      "processed": "2026-12-15T20:14:31.929945+00:00",
+      "episode_id": "2ad1c17759cb4c37"
+    },
+    "e9e1f1082a38204e": {
+      "url": "https://traffic.megaphone.fm/PACIFICINVESTMENTMANAGEMENTCOMPANYLLC6276480313.mp3",
+      "title": "The Credit Market Lens: A Record Year of Supply Hasn’t Drained Liquidity",
+      "feed": "PIMCO Pod",
+      "processed": "2026-12-15T20:17:53.062314+00:00",
+      "episode_id": "e9e1f1082a38204e"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-15T15:51:33.906200+00:00"
+  "last_updated": "2026-12-15T20:17:53.062361+00:00"
 }
