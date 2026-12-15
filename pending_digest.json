@@ -1,4 +1,30 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "Just how strong is Russia’s economy?",
+      "published": "Tue, 15 Dec 2026 08:00:00 +0000",
+      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d7354e0f-d1ae-4071-96f2-fd5915036b56/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d7354e0f-d1ae-4071-96f2-fd5915036b56&feed=IFy3imsg&t=podcast&e=nx-s1-6078553&p=510325&d=503&size=8063355",
+      "feed": "The Indicator (Planet Money)",
+      "provider": "NPR",
+      "priority": 3,
+      "tags": [
+        "Russia",
+        "Sanctions",
+        "Brent",
+        "Oil",
+        "Natural Gas",
+        "Wheat",
+        "Coal",
+        "Inflation",
+        "Sovereign debt",
+        "EUR",
+        "INR",
+        "CNY",
+        "Risk sentiment"
+      ],
+      "summary": "**Summary**\nThe EU proposed its 22nd sanctions package against Russia, widening action on energy imports and banks. An RUSI expert argues Russia's economy is smaller than its influence suggests, but is helped by commodity exports and a PPP-adjusted size that ranks it 4th-5th globally. It still matters for energy and agri markets and for sanctions-driven flows in India and China.\n\n**Key points**\n- The EU's 22nd package comes five years into the full-scale invasion. It expands measures on energy imports and on banks.\n- Russian GDP is about $3tn at market exchange rates, a bit above Italy and a bit below France. On PPP it ranks 4th-5th, against about 10th at market rates, because US costs are roughly 2.5x Russian costs.\n- Russia is the 3rd-largest oil producer and the 2nd-largest crude exporter after Saudi Arabia. It is also a top exporter of coal and natural gas and the world's biggest wheat exporter. It is influential in these markets without being a price setter.\n- China and India remain large buyers of Russian oil and are ignoring US and European sanctions.\n- Russia has gained from the US war with Iran, which has pushed up oil and other commodity prices.\n- Central bank governor Nabiullina has limited inflation while financing the war. Russia raised taxes and imposed capital controls.\n- GDP growth has slowed to about 1% from 4% three years ago, and the civilian economy is contracting. Strains show up in inflation and in household and corporate stress.\n- The expert does not expect a sovereign default within 6-18 months.\n\n**FX / rates implications**\n- Higher oil prices from the Iran conflict support Russian revenues. Sanctions have so far not stopped Russian crude from reaching India and China. That keeps INR and CNY oil-import channels active, though secondary-sanction risk remains.\n- Tighter EU energy and bank measures are a modest tail risk for Brent and gas. They also raise the risk of supply-chain disruption for Asian importers.\n- Russia's wheat dominance matters for agri prices and food inflation in importing EM countries.\n- For LATAM, higher oil and commodity prices are a modest support for exporters such as BRL, COP and MXN.\n\n**Watch list**\n- Details and timing of EU approval of the 22nd package.\n- Any secondary-sanction action on Indian or Chinese buyers of Russian oil.\n- Russian inflation and growth data.\n- Brent direction tied to the US-Iran conflict.",
+      "summarized_at": "2026-12-15T11:03:39.067721+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-15"
 }
