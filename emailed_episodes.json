@@ -22049,8 +22049,29 @@
       "feed": "Reuters Econ World",
       "processed": "2026-12-16T19:48:00.598988+00:00",
       "episode_id": "fa0f94eedd5fcdfd"
+    },
+    "8208c6e8a70474e4": {
+      "url": "https://mcdn.podbean.com/mf/web/hmyfcem639waji4s/AAR_EM_Fixed_Income_KAL-1-WYZLFZ9H679es.mp3",
+      "title": "EM Fixed Income: Caution Tests Conviction into 2027",
+      "feed": "At Any Rate Podcast",
+      "processed": "2026-12-16T21:58:46.768790+00:00",
+      "episode_id": "8208c6e8a70474e4"
+    },
+    "b9bd22559d85be2e": {
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/81ba680d-f23b-4a8e-989d-6b56d91d87ee.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "Where Companies Are Putting Their AI Dollars",
+      "feed": "Thoughts on the Market",
+      "processed": "2026-12-16T21:59:45.604255+00:00",
+      "episode_id": "b9bd22559d85be2e"
+    },
+    "f30b3c66868eb267": {
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/685c5b8d-7f8d-4181-bd57-73b1776ecc2c/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=685c5b8d-7f8d-4181-bd57-73b1776ecc2c&feed=tc4zxWgX",
+      "title": "AI Trade, Nvidia Fallout, China Chips & Cybersecurity Surge",
+      "feed": "CNBC - The Exchange",
+      "processed": "2026-12-16T22:02:50.367198+00:00",
+      "episode_id": "f30b3c66868eb267"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-16T19:48:00.599034+00:00"
+  "last_updated": "2026-12-16T22:02:50.367240+00:00"
 }
