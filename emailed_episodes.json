@@ -22014,8 +22014,15 @@
       "feed": "Financial Times Unhedged",
       "processed": "2026-12-16T04:41:45.467645+00:00",
       "episode_id": "67d8c563e1fc8043"
+    },
+    "47bc10e63c25548b": {
+      "url": "https://sphinx.acast.com/p/acast/s/behindthemoney/e/6b21697fea3ac8f2e34cfe59/media.mp3",
+      "title": "How Warren Buffett built his trillion dollar empire",
+      "feed": "Financial Times Behind the Money (Macro)",
+      "processed": "2026-12-16T06:53:54.751581+00:00",
+      "episode_id": "47bc10e63c25548b"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-16T04:41:45.467690+00:00"
+  "last_updated": "2026-12-16T06:53:54.751622+00:00"
 }
