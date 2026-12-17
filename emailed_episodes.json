@@ -22077,8 +22077,29 @@
       "feed": "Goldman Sachs Exchanges",
       "processed": "2026-12-17T06:41:25.904935+00:00",
       "episode_id": "48152c8cf054bd97"
+    },
+    "1f7c954897c080fa": {
+      "url": "https://www.buzzsprout.com/1572577/episodes/20284534-what-does-2027-hold-for-macro-and-markets.mp3",
+      "title": "What does 2027 hold for macro and markets?",
+      "feed": "Standard Chartered Macro Bytes",
+      "processed": "2026-12-17T16:06:22.918859+00:00",
+      "episode_id": "1f7c954897c080fa"
+    },
+    "4db6af4727b46121": {
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/f2baaa70-2619-4ea0-8b0b-b5220152993f/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+      "feed": "Odd Lots (Bloomberg)",
+      "processed": "2026-12-17T16:12:01.288082+00:00",
+      "episode_id": "4db6af4727b46121"
+    },
+    "3955839fc38427d6": {
+      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/473665d6-3998-496c-a40f-5eca42ada1f0/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=473665d6-3998-496c-a40f-5eca42ada1f0&feed=IFy3imsg&t=podcast&e=nx-s1-6081750&p=510325&d=537&size=8597486",
+      "title": "The year in tariff refunds, corporate campaign reform, and a cartoon coyote",
+      "feed": "The Indicator (Planet Money)",
+      "processed": "2026-12-17T16:13:22.990392+00:00",
+      "episode_id": "3955839fc38427d6"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-17T06:41:25.904983+00:00"
+  "last_updated": "2026-12-17T16:13:22.990443+00:00"
 }
