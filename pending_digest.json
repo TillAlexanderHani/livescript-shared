@@ -1,4 +1,29 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "Graham Capital on Macro Investing, AI, and Market Volatility",
+      "published": "Thu, 17 Dec 2026 05:00:00 -0000",
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD2338969950.mp3",
+      "feed": "Goldman Sachs Exchanges",
+      "provider": "Goldman Sachs",
+      "priority": 3,
+      "tags": [
+        "Fed",
+        "ECB",
+        "BoE",
+        "BoJ",
+        "UST 10y",
+        "Term premium",
+        "Brent",
+        "Inflation",
+        "Fiscal",
+        "Risk sentiment",
+        "Credit",
+        "Elections"
+      ],
+      "summary": "**Summary**\nGraham Capital founder Ken Chropen (about $21bn AUM, roughly 75-80% macro) gives a broad macro read. He sees a fluid geopolitical backdrop, active DM central banks, sticky inflation, a mispriced term premium and a shaky AI capex financing story. It is a DM-centric, discretionary view, with no EM Asia or LATAM content. Its relevance to EM FX/rates is through the Fed, UST yields, oil and risk appetite.\n\n**Key points**\n- Midterms delivered a \"blue wave\", which he sees as less pro-business and less pro-AI for Congress. He expects a less volatile president over the next two years.\n- Central banks are \"really active\": at each Fed, ECB, BoE and BoJ meeting there is a chance of a hike. Graham's risk is mostly in rates.\n- Risk-free rates are about 4.5%, which makes financing AI capex harder. He calls the AI trade \"shaky\", and says a correction in concentrated AI equities would not be unexpected.\n- Brent is about 90, versus a 70 low this year and a 110 high. The Middle East is a key inflation driver. Iran's leadership is described as radical, and a blue wave and a possible Netanyahu exit could push toward de-escalation.\n- The economy is described as robust despite last week's weak payrolls. The Fed has been off-target on inflation for 68 months.\n- Term premium is only about 60bp for 10y versus 1-2y, which he thinks is mispriced. Neither party shows appetite to address deficits.\n- Bonds no longer reliably diversify equities. Cash is attractive and macro is a diversifier.\n- CTA flows matter: momentum funds may have flipped from short to long bonds a few weeks ago.\n\n**FX / rates implications**\n- A low term premium alongside rising deficits points to long-end UST steepening risk. That would be a headwind for EM duration and for a stronger USD via higher real yields.\n- Sticky inflation and hike risk at the Fed, BoE, ECB and BoJ imply less room for EM easing. This favours carry in high-yielders only if volatility stays low.\n- Brent at about 90 and a possible Middle East de-escalation would help oil importers (INR, PHP, KRW, THB) and lower inflation expectations. A re-escalation would do the reverse and support oil exporters (COP, MXN).\n- An AI equity correction would hit KRW and TWD, which are tied to tech, through risk-off.\n\n**Watch list**\n- Fed, ECB, BoE and BoJ meetings for hike signals.\n- Brent between 70 and 110, and Middle East headlines including Israel's leadership.\n- 10y term premium and deficit news.\n- Momentum and CTA positioning in bonds.\n- AI mega-cap equity concentration.",
+      "summarized_at": "2026-12-17T06:41:25.904935+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-17"
 }

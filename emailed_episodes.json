@@ -22070,8 +22070,15 @@
       "feed": "CNBC - The Exchange",
       "processed": "2026-12-16T22:02:50.367198+00:00",
       "episode_id": "f30b3c66868eb267"
+    },
+    "48152c8cf054bd97": {
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD2338969950.mp3",
+      "title": "Graham Capital on Macro Investing, AI, and Market Volatility",
+      "feed": "Goldman Sachs Exchanges",
+      "processed": "2026-12-17T06:41:25.904935+00:00",
+      "episode_id": "48152c8cf054bd97"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-16T22:02:50.367240+00:00"
+  "last_updated": "2026-12-17T06:41:25.904983+00:00"
 }
