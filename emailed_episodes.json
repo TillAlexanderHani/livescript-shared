@@ -22280,8 +22280,22 @@
       "feed": "At Any Rate Podcast",
       "processed": "2026-12-18T18:25:58.112010+00:00",
       "episode_id": "a4014d3c18cca77b"
+    },
+    "87ec9ee43d03b166": {
+      "url": "https://mcdn.podbean.com/mf/web/dwcfim3jhjvprm8m/AAR_Barry_18Dec2026_KAL_1_CCQ75QJ3.mp3",
+      "title": "US Rates: Year-end funding outlook",
+      "feed": "At Any Rate Podcast",
+      "processed": "2026-12-18T21:21:27.901117+00:00",
+      "episode_id": "87ec9ee43d03b166"
+    },
+    "d2f900af7fcf1a49": {
+      "url": "https://mcdn.podbean.com/mf/web/328nvu8dym28kh88/Podcast_12-18-26.mp3",
+      "title": "The Farm Bill passes: What that means for the markets",
+      "feed": "McKeany-Flavell Hot Commodity Podcast",
+      "processed": "2026-12-18T21:24:43.070563+00:00",
+      "episode_id": "d2f900af7fcf1a49"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-18T18:25:58.112063+00:00"
+  "last_updated": "2026-12-18T21:24:43.070608+00:00"
 }
