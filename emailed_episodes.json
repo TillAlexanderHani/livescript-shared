@@ -22154,8 +22154,29 @@
       "feed": "PIMCO Pod",
       "processed": "2026-12-18T01:08:55.373047+00:00",
       "episode_id": "c8d827c73e5c6b23"
+    },
+    "b976ff0bdcd05b89": {
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD8143466081.mp3",
+      "title": "Oil, Gold, and Copper: The Impact of Geopolitics and AI",
+      "feed": "Goldman Sachs The Markets",
+      "processed": "2026-12-18T05:57:16.109098+00:00",
+      "episode_id": "b976ff0bdcd05b89"
+    },
+    "1c8b4da500d78aaa": {
+      "url": "https://rss.art19.com/episodes/be56488c-3973-41e6-999c-fa2d4e4c9a2a.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "281: The Biggest Investment Themes of 2026: AI, Geopolitics and What Comes Next in 2027",
+      "feed": "BlackRock - The Bid",
+      "processed": "2026-12-18T05:59:42.262668+00:00",
+      "episode_id": "1c8b4da500d78aaa"
+    },
+    "f495cd2eb847c6ac": {
+      "url": "https://sphinx.acast.com/p/open/s/664394a442f6710013618119/e/6b22cd7f1deddfca6d17fd83/media.mp3",
+      "title": "How China is winning the car wars. With Michael Dunne",
+      "feed": "The Economics Show",
+      "processed": "2026-12-18T06:03:19.397436+00:00",
+      "episode_id": "f495cd2eb847c6ac"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-18T01:08:55.373085+00:00"
+  "last_updated": "2026-12-18T06:03:19.397483+00:00"
 }
