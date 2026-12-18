@@ -22140,8 +22140,22 @@
       "feed": "Financial Times Unhedged",
       "processed": "2026-12-17T21:38:57.778412+00:00",
       "episode_id": "57bdffe998ec6b34"
+    },
+    "2c914c9743c7909f": {
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/578536f5-db41-4e43-a39a-533e5b12c563.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "The CEO Agenda for 2027",
+      "feed": "Thoughts on the Market",
+      "processed": "2026-12-18T01:04:27.649949+00:00",
+      "episode_id": "2c914c9743c7909f"
+    },
+    "c8d827c73e5c6b23": {
+      "url": "https://traffic.megaphone.fm/PACIFICINVESTMENTMANAGEMENTCOMPANYLLC3246685228.mp3",
+      "title": "AI’s Next Bottleneck: Built But Not Switched On?",
+      "feed": "PIMCO Pod",
+      "processed": "2026-12-18T01:08:55.373047+00:00",
+      "episode_id": "c8d827c73e5c6b23"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-17T21:38:57.778459+00:00"
+  "last_updated": "2026-12-18T01:08:55.373085+00:00"
 }
